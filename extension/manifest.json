@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Subscriptions Tweaks",
+  "version": "0.1.0",
+  "description": "Personal tweaks to the YouTube subscriptions page.",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["data/videos.js", "features/hulse-pick.js"],
+      "css": ["features/hulse-pick.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,1247 @@
+# Rotation for the Elliott Hulse card: likely "Yo Elliott" viewer Q&A plus mindset / life-advice talks.
+# Picked by hand from titles. Every 2010-2016 video is listed, newest first.
+# Commented-out lines are excluded: uncomment one to bring it back, comment one out to drop it,
+# then run tools/build_video_list.py to regenerate extension/data/videos.js.
+
+# ININ9qzzR48  # Heavy Clean & Press (Strength Camp Challenge 2016)
+# HbfrvexWLwU  # Med Ball Chest Pass (Strength Camp Challenge 2016)
+# ymPIBISDNZI  # Farmer Carries (Strength Camp Challenge 2016)
+# Llox7IawSeM  # High Volume Clean & Pressing Workout
+# aiggTEHwvB4  # Living Fuel Strength Camp Challenge 2016 Highlights #1
+# QxHEuI4JcBs  # How To DOMINATE Pull Ups & Shuttle Run (Strength Camp Challenge)
+# whtcuiU-Gac  # Breathe Into These Balls
+# elA23cKm6n8  # My Favorite Superfoods Shake
+8-Pj0pSQ8m0  # Surround Yourself With Like Minded People
+# hYjrRAzhDLE  # Strength Camp Weightlifting Class
+# 44VlWDvICgA  # Weightlifting & Bodybuilding Workout
+# _QfBYoYPqWE  # Elliott Said WHAT?!?!
+# _CNlO-puDeY  # Women's Arms and Abs
+# 4CkFx6LIumM  # 50 Reps of 205 (Try This Mountain Top Workout)
+w5HZEtYzEBc  # Information Constipation (why I gave away 90% of my books)
+# uHWIKFSb-ZA  # Do This Workout First During Off Season
+# an-o7Q7Fq6k  # Low Reps for Heavy Pressing
+JcynYjkVIug  # Reborn Through Battle Scars
+# MrNyyNShViU  # 3 Training Styles That Will All Get You Jacked
+# TsO0P-hiV5Q  # Train In A Hurricane!
+# i_FcQIW8pAU  # Sure Way to Get Kicked Out of L.A Fitness
+# r1yp0QYbmXk  # Underground Growth Gains (update)
+# MEK3D2s3-eE  # Want Results? Then Train Like This!
+# eVusSzMgbZk  # Don't Let This Happen To You...
+# FCVngVX_C3c  # How NOT to Front Squat
+fMixfAMtD1w  # Turn Your Failures Into PRs
+# rnZ93swKFZk  # Attention Powerlifters!
+# MWdSseU3r-o  # [COACHED] Nothing But Progress!
+# pc8aBvDDP_c  # Combat Hippie Workout
+# wPWWeiBx0w0  # Strength Camp Clinic & Business Certification
+# mwdNuLiBX1c  # [COACHED] Athlete Speed & Strength
+# U4GW2VRoIMQ  # Push Yourself To The Limit Using This Method
+# nTNMvFZaqXw  # [COACHED] The Strength Camp Dance
+# ocKqAT0eBO8  # Heavy Block Press & Mobility Drinks
+# Wj9DxnscZkE  # SCC16 Event #5 (Deadlift/Sled Pull)
+# FHOdXe3n9K4  # [COACHED] Trap Bar Deadlift & Prowler Push
+# 8AeGrkREJZU  # Lifts That Rip Your Pants
+# xmX2b5mmBds  # SCC16 Event #4 (Pull Up/Shuttle Run)
+# VZsE-ehu7KA  # [COACHED] Olympic Lifts with Mr. Novak
+# 4GRt7yow4xs  # Tiger Iron
+# nC7y2EMT86c  # SCC16 Event #3 (Farmer Carries)
+# hdJpH3brZ_w  # [COACHED] Strength Camp Womens Class
+# nJ3iz8c9Zjo  # The Monkey King
+# nkYJRVda66I  # SCC16 Event #2 (Med Ball Toss)
+# IXCoalOrjTI  # [COACHED] Let's Get It!
+# 0lYDN6-oNzM  # SCC16 Event #1 (Clean & Jerk)
+# 5xySmumrfT8  # Strength Camp Challenge & World Summit '16
+# mwD_3rTWg5c  # Fall 2016
+# PxBUIFb0ZMc  # FAMILY: Strength Camp Farm Day
+# Cg7wJnoT6Bg  # katabasis 916
+# QfSpmaoWWKw  # Dynamic Meditation Camp [August 2016 Sign Up]
+# YmBOKq7mEe8  # katabasis 816
+# Qkr7U_26eeY  # katabasis 716
+# yCw3eKCT_wA  # Elliott Speaks With Queen and King Dana & Rob Bailey
+# yddqdaukH_s  # Elliott Speaks With King Frank Yang
+# aeqjB-hlH9Y  # Elliott Speaks With King Brandon Carter
+# -vM4U4A2YNc  # Elliott Speaks With King Greg O'Gallagher
+# JxTuI7bSaa8  # katabasis 616
+# qWWlA0DNcfc  # Elliott Speaks With Barstarzz Kings
+# S38fZ5RCDcU  # Strength Camp Challenge 2015 (Strongman Medley By HPC)
+# MBGI5SAhvHA  # Elliott Speaks With King RSD Tyler
+# NXUTR1bdq6s  # katabasis 516
+# gVUAP_HwKzk  # Elliott Speaks With King Ronnie Coleman
+# JH6X53G0hl0  # katabasis 416
+# bhPplxPTFZM  # katabasis 316
+# w1IHEu95tEk  # katabasis 216
+# VMPYqRn_afA  # Strength Camp Challenge 2015 (Deadlift by CNS)
+# L-aTppqiU2c  # katabasis 116
+XqecY696sRM  # Law Of Attraction (Strength Camp Anniversary)
+# S7OCHzyj47s  # Strength Camp Challenge 2015 (Hurdle Jump by Overtimeathletes)
+# paEBZylI9jE  # Strength Camp Challenge 2015 (Sled Push/Pull by FMI)
+# 7-FWzFbfxTc  # Strength Camp Challenge 2015 (Bench Press by BiOptimizers)
+# sTa5cWwUJwo  # King 1.19.16
+# DO645NHd4To  # Strength Camp Challenge 2015 Highlights
+# Y-CTmsSEH9M  # How To Foam Roll For Heavy Squats
+# FKCHsiZvdm8  # Brain Science For Bodybuilding
+# ArhmmMW_-IA  # Neurotransmitters, Chinese Elements and Barefoot Sprinting
+# hOkeP0iUrsk  # Love STRONG CHICKS and Deodorant
+A3QvfwyUVCs  # Small Steps For KING Sized Success
+# mNj7D6M0dQs  # NEW: Strongman Guitar Riffs
+# 8T9JE_-o-vY  # Invitation To My YouTube Celebrity Party (strength camp challenge info)
+# jG0g0-v7Z48  # Hijinks With Brandon Carter and Friends
+# FjQr2vW30qw  # Olympic Lifts For Beginners [OPEN GYM]
+# idOvIZiN3rE  # Strength Camp Challenge Updates
+# Jjs3lxHL6sM  # Whats Happening To This Strength Camp Channel!?
+# 52WMMhuaFK8  # Freak Strongman vs. Crazy Knife Attacker [OPEN GYM]
+# LGIGpKpiUuY  # Gain Size & Strength With Rhythm Squats
+# K0jKvxp6iw0  # Athletic Strongman Medley Tips (Strength Camp Challenge)
+# CuT8-kCO-_g  # Challenge Your Core & Stabilizers With This Movement [OPEN GYM]
+# bKYigyE5I64  # Hit a New PR Using This Technique
+# McNx7OknZAg  # Chris "ex-POG" Jones & BBC Announcement
+# fjXfnGtswqA  # Novice Class Addition (Strength Camp Challenge)
+# Ui7QbgntNnk  # Endurance Bench Pressing [OPEN GYM]
+# ABJlRpdZmMI  # Simple Method For Mass, Strength, and Breaking Plateaus
+# g7qpW_BvTtw  # Heavy Pressing & Arms w/ X-BAR  [TRAIN]
+# x_XzXYEwbhM  # Tips To Win (FMI Sled Strength Camp Challenge)
+# JZ0TxNXGbYM  # Momentum Strength and Sacrifice [OPEN GYM]
+# YHTg3HQkabY  # 8 Things To Do On Off Days
+# d1KiVc5dFEE  # How To DOMINATE 225 Bench Press For Reps (Critical Bench)
+# RyFJKPaLUQI  # What It Takes To Win The Strength Camp Challenge
+# FDgWWFfHQR0  # 3 Exercises That Will Test Your Strength
+# Tl9SulxkOzk  # St. Petersburg FL Gym Strength Camp
+9wftMeTCTy8  # Success Is The ONLY Destination
+# 6zUogeuOIM8  # OFFICIAL Weights & FREE 12 Week Program (Strength Camp Challenge)
+# uc6ICNMnOec  # Speed & Power Workout
+# NDwjVPTwea4  # Try These 2 Lunge Variations [OPEN GYM]
+# vwb4rfWu6q0  # Partner Up With Strength Camp
+# dZ80gi68oTU  # Intermediate Hybrid Olympic Lifting Program
+# IDHH2ULNjN0  # How To Prep For Olympic Lifts [OPEN GYM]
+# cnZuE30EWC8  # "Boulder Muscle" Gains And Footwear Foul [SQUAD]
+QSpPGZ7ZiVY  # Do You Really Need To Compete?
+# yhtQKEygCPU  # 5 Day Strength Training Phase
+# Q4EE2hnfpIY  # Deep Squats For Stronger Stabilizers [OPEN GYM]
+# AeytfFW2ysw  # Try This COMPOUND Arm Workout [TRAIN]
+# 8FoBaE-6R7I  # Core Strength and Yoga Program
+# vP3FcCMlL7w  # Overhead Pressing Mistakes [OPEN GYM]
+# 1dWXQuiLahM  # Strength Camp Challenge Final Event (Athletic Strongman Medley)
+# xbggGTJhvMY  # Core Workout With NFL Running Back
+# WZwjmSOraxM  # [OPEN GYM] Power Meets Technique
+eobQe1BrqQA  # The Critical Tracking Habit
+# wsbE9j6U5R0  # [SQUAD] Feel Fear & Do It Anyway (What I Learned From Strength Camp)
+# 8u8brJAXeGo  # [TRAIN] Dumbbell Assault
+# NeJzisRz_jg  # Strength Camp Challenge Event 3 (Deadlift)
+# kCHXOTvdlHY  # [OPEN GYM] Dig Deep and Commit!
+# 6SUEdYAUerA  # FOUR Seasons For Strength Gains
+# 48mX0wYxUMU  # [SQUAD] Savage Ballin 2 on 2
+# xybBJvA5t3M  # Strength Camp Challenge Event 2 (FMI Sled)
+# Z5MlvxNRNG8  # [TRAIN] Body Weight Workout With Muscle Up Tutorial
+# NBp4QVGOxN4  # [OPEN GYM] The Aggression-Expression Workout
+qUWy4ekkv2Q  # EVERY Workout Must Be A Winner?
+# VTELLhfbUaI  # [SQUAD] Work Hard, Play Hard
+# ufM-nOjQqBE  # Strength Camp Challenge Event 1 (Bench Press)
+# 57oAShm9p3s  # [TRAIN] Impressive Pressing That Never Stops
+# p-q3w_BfREI  # Strength Camp Member Spine Fracture Recovery
+# bT3FH_kG_hk  # [OPEN GYM] Strongman & Slam Dunks
+# 3bHZeq3f2I0  # Best Results For Body Building Beginners
+# Fds3u7uG3wg  # [SQUAD] Train Now... F*ck Around Later
+# L5gksFRSiPc  # Registration NOW OPEN (Strength Camp Challenge 2015)
+# k2DRW-BMCJk  # [TRAIN] Hybrid Workout With NFL Running Back
+# Mm5AIQKkyik  # [OPEN GYM] Growing Stronger Environment
+# Q3w2-8IVtBw  # Bedtime Ritual For Proper Gains
+# CRfYQ3_s_Tk  # [SQUAD] Samurai Swords, and The Power of Authenticity
+# de0PZleDDWQ  # Strength Camp Challenge 2015
+# iBhlAhk8kgk  # [TRAIN] Tug Of F*cking War?
+# OtqxUR5bjD0  # [OPEN GYM] "If You're Not Scared Its Not Worth Doing"
+# 5NmH3SCugTg  # Do NOT Build Traps Like This!
+# ShJFLdgICTc  # [SQUAD] Weird Stuff Goes On When Elliott's Away
+# azIcEUdXjQk  # [TRAIN] Total Body Power & Speed
+# D0NfhsgIkgg  # [OPEN GYM] Slap More Plates On The Bar!
+# dELJwt6JQO4  # "corrective deadlifts, rows and pressing" 6.17.15
+# n77jUX7C-G0  # [TRAIN] The 265 lbs Of Concrete Challenge
+# CNm3sj7-xo8  # "Couples Making Gains Together, Stay Together" 6.15.15
+# -0eiv9YEqVY  # Squats! Squats! Squats! EVERYBODY
+KjLBm30LBmc  # "Shit People Ask Elliott" (Part 9) 6.13.15
+# yk07GQxBR6k  # [SQUAD] American GINGER Warrior
+# ZL0ZN6BCaxY  # "Workouts That Make You Sore & Tired" 6.10.15
+# Le-JPmhYVsQ  # [TRAIN] Heavy Chains & Cleans Workout
+# 1WYaz0FXLUY  # [OPEN GYM] Over-Achievement Addicts
+h_scsDcqdHg  # "Shit People Ask Elliott" (Part 8) 6.6.15
+# KqK-4ChbO64  # [SQUAD] Big Ass Jerk
+A4dVbtE_hCg  # "Greatness Loves Momentum" 6.3.15
+# RlKVVLRrVrY  # [TRAIN] Unreasonable Muscular Demands?
+# Cuk3kstRtng  # St Petersburg Gym Strength Camp
+# uytyOHtCad8  # NEW Full Body Hypertrophy Program 6.1.15
+# 3HwJsY1zNSk  # [OPEN GYM] Respect This Weight!
+QhVvG2JTd54  # "Shit People Ask Elliott" (Part 7) 5.30.15
+# u2BtnmzdAcY  # [SQUAD] Voo-Doo Muscle Massacre
+# x-UdQGycdFg  # [TRAIN] Chest Blasting & Metabolic Trashing
+# HtzOmXJuvWY  # "Doubled Her Deadlift!" - 5.25.15
+# r5UBUabqP90  # [OPEN GYM] No Struggle, No Muscle B*tches!
+# fnHlzgdPNso  # [SQUAD] Snitches Get Stitches
+kAL-GuHSirE  # "Shit People Ask Elliott" (Part 6 ) 5.20.15
+# kUND5F4GF-8  # American Ninja Warrior At Strength Camp
+# spnTue69ebw  # "Train Series Is Coming Back" - 5.19.15
+AQP9AKhUVBU  # "Shit People Ask Elliott" (Part 5 ) 5.18.15
+# 971QMyhN3OQ  # [OPEN GYM] Big Jumping Gains
+# c5CLRM_kCvc  # Strength Camp Mural Reveal by: Marvin Kangsen
+# k8A4ICqReiY  # "Destroyed My Leg Muscles" - 5.14.15
+# MimbMSi1e3w  # [SQUAD] Snap Clap & Cracked Shoulder
+# s_lQqT1mlKs  # "Sick Workout With Cool Ben" - 5.12.15
+hZ3FjZ5pVCA  # "Passion Frequency" w/Bashar - 5.11.15
+# r7QkiV7Em8c  # [OPEN GYM] Lift This Stone, or You Can't Go Home
+DofgaHAKmCo  # "Loquacious Q&A" - 5.8.15
+# kcclal8ZzsI  # "Bench Press Disaster" - 5.7.15
+# LrbhSsDAROM  # "Who Stole My Journal!?" - 5.6.15
+NgG0whdoZUM  # "The Science of Being Great" - 5.5.15
+# gP1B65zNKq0  # "Strongman and Bulls#%t" - 5.4.15
+# TO65OGMG4-o  # New RUGGED Power Racks
+# FDLFkz6lHEc  # "Rainy Day Bodybuilding" - 5.1.15
+# ZGeOkwAia5g  # Training Vlog - 4.30.15
+# h5ASdAq3sXo  # Strongest Version Of Strength Camp
+-LnLTf1GU8Q  # The Legacy (Resurrection Part 3)
+wuL7psKfiI0  # The Journey (Resurrection Part 2)
+sT4O_1IiS8E  # The Calling (Resurrection Part 1)
+# J54STAeezaw  # Strength Resurrection
+# n3nwWmySgSs  # Power & Posterior Chain Workout
+6kxt2-aC1dE  # Elliott's 5 Favorite Audiobooks (audible.com)
+SkTHEVhZXtQ  # The Path to the Strongest Version of Yourself (Best Of Yo Elliott)
+# T2wc_X0iPkY  # 1,000 Mile Bike Ride To Strength Camp
+# 8WH7w7lrLf0  # [Training Vlog] Full Body: Focus on Posture
+AznvMnRtwvk  # Never CHOKE Again (In Sports & In Life)
+# F9dvHAoL1xY  # [OPEN GYM] Increase Deadlift By 70 lbs In One Day!
+0Gzf599YzqQ  # You Know What's in Your Heart (Best Of Yo Elliott)
+# cRfsuBcJvtQ  # Spontaneous Dancing Body & Mind Meditation
+# ZueGfyiWTLc  # Paul Chek Swiss Ball, Core Strength and Dreams
+# NcS50KYlIPQ  # Arms, Abs & Nervous System Training
+# 9RgjjmMq_O4  # [OPEN GYM] Reckless Workouts
+# NFwX_ooDtXg  # Abdominal & Low Back Strength Mechanics
+2uEvz8nL4oo  # FOLLOW YOUR HEART [Best of Yo Elliott]
+# I2doMGZRbsc  # Chest, Abs & Functional Leg Workout
+# iGXncgpAwv4  # Intuitive Stretching For Weightlifters & Athletes
+rjZFYY00ZHs  # How The Best Trainers Become Wealthy By Helping People
+# NKFej13L2bw  # Swiss Ball Hip Thrusters (for upper hamstrings, abs & glutes)
+# VfYTvEAczjw  # Hip Extension / Knee Flexion Exercise (for hamstrings, glutes and abs)
+# wj7ywwDlDCk  # [OPEN GYM] Rope Battles & Muscle Blasting
+# -linSOFYjIk  # Jack Knife Exercise (for abs, low back and hip flexors)
+6PZ_Gdg7oi4  # Becoming Stronger [Best Of Yo Elliott]
+# xwbEhcSPLT4  # Parkour at Strength Camp (5 Moves for Beginners)
+TXHUSSDv7JE  # 1,000,000 STRONGER! (allow life to drive you crazy)
+# PZKqlfCi9bc  # Strength Camp eCoach: Dumbbell Snatch
+# e_h3cJvOUBk  # High Volume Full Body Workout (post hernia surgery)
+# 93p7V7SXUMk  # Mind & Muscle Regeneration Through Fasting
+# h6nxexHhvxA  # [Open Gym] Correcting Crooked Squat Form
+# BI38xorTCT8  # How Exercise Grows Your Intelligence
+v2UxicGMTkQ  # Ahead on Our Way [Best Of Yo Elliott]
+# 7rQkcQdwcso  # 4 Exercises For Stronger Hands & Forearms
+# deKcY2ZMyZQ  # Strength Camp eCoach: Integrated Lunge
+# BSgLgtf93j8  # Shoulder & Rotation Workout (post surgery)
+lxgOkTyjyJI  # The Power Of Appreciation & Refrain
+# ODEe-vLk-6c  # [Open Gym] Why You Need Stronger Hands
+# auJ6OL2sy8o  # [TRAIN] Training After Hernia Surgery
+# 6XgsJGTrts0  # Strength Camp eCoach: Push Press
+# pv9jq-Pv42Q  # [OPEN GYM] Girls Grow Stronger
+# wz6gXtMsnXg  # Fasting For Ramadan (no food no water 30 days)
+# QAmF-Dxy6cg  # Beginner Deadlift Full Walkthrough
+wOuk4ctMwBo  # Your Future [Best Of Yo Elliott]
+ylfBls2Ya9c  # You're Supposed To Fail [Best Of Yo Elliott]
+# QEje2HsPuzY  # Corrective Exercises For Stronger Deadlifts
+# LBV2kjuGGIk  # Stretches for Stronger Overhead Press
+# C65ZsguuayM  # Strange Technique to Correct Squat Form
+# SO3PTkDz2c4  # [TRAIN] Bodyweight Beast Muscle
+L241i4qX70M  # An Invitation To Grow Stronger [Best Of Yo Elliott]
+# D2vNZCcTsB8  # Elliott's Football Highlights #1
+# OuH_t6by1gQ  # [TRAIN] Strength Camp Clinic
+# YHN0SGa-68Q  # Strength Camp eCoach: Renegade Row
+I9lYMgFP2Aw  # Creating Emotions & Infectious Energy (Random Rant At Gym Clinic)
+# j-1FmDh2_W0  # Weird Movement May Increase Bench Press
+# F6qXMvj3Slw  # Awkward Face and Mouth Exercises
+# TiEZWzQnAw4  # [TRAIN] Heavy Reps Chest Workout
+# s2_Eb3Dil9I  # Full Body Functional ATTITUDE
+epI3NttnAcc  # 1 Easy Method to Meditate and Balance Your Nervous System
+# OUTUCrSnc4c  # [OPEN GYM] Last Man Standing!
+# 6aLms_OhYkM  # [TRAIN] Upper & Lower Muscle Complex (w/ Abs Finisher)
+# 3Jgqc73kJEw  # Strength Camp eCoach: Bench Press Variations
+# Hxar8p0WcIM  # 4 Critical Stretches that Cure Your Worst Imbalances
+# naRLgBtPTV0  # [OPEN GYM] Bailing Hay for Big Muscles and Bananas
+# MFMMkknd820  # [TRAIN] Heavy Reps Arm Workout
+# 85XSvLO3uXY  # Strength Camp eCoach: Elevated Reverse Lunge
+# H3eEslxMwuw  # 3 Tips For New Strength Gains
+# o-eOqcBOIi0  # Shredded Athletic Legs (weird frontal plane exercise)
+# gLjs_e_ZHkg  # [OPEN GYM] Simple Stretches To Fix Your Deadlift
+# JBPc8bGJ9lA  # [TRAIN] Metabolic Surge Workout #1
+# N1cXazVYDQs  # Squat Like You Shit
+# nlPE49zlez4  # How To Escape A Failed Squat (without crushing yourself)
+# XbzxhALP1O8  # [OPEN GYM] Chest Pump Workout w/ obnoxious sound effects
+# cPZFg9nriB0  # Front Squat MAGIC
+# uo6DPONOqhQ  # [TRAIN] Explosive Leg Workout
+mEJE66rE97s  # Elliott's "Lucky Charm" for Training & Business
+# c2uVtX44nfg  # 2 Stretches for Bad Shoulders
+# bAShN95Grz0  # College Football Buddy Workout
+# mE5GbpOf3Zg  # UPGRADE Your Training Partner Now!
+# EeSNW-zQcgw  # [OPEN GYM] Stable Base For Aggressive Beast-Mode
+# zxH8oJYgK-4  # Best day of the week for GROWING STRONGER
+# 00TVwlY4i6Y  # [TRAIN] Explosive Back Workout
+# 2sNPxQt2X_Y  # Methods for Stronger Posture (w/ Guest Randy Clarke NST)
+# GDSbXazc-B0  # Simple Stretch For "Duck Feet" (or gigantic balls)
+# fEn3KAjQHYE  # Best Ab Exercise Alternative to Tornado Ball (do this in any gym)
+# 547LNkzQmI8  # [OPEN GYM] Explosive Deload & Sexy Deadlifting
+# Fz9vYCsjfpk  # [TRAIN] Explosive Chest Workout
+6AyVI7VvBZQ  # Elliott's Strange & Surprising Journey Of Success
+# xCO_h2bT-Z0  # [OPEN GYM] Best exercise order for Monday workouts
+# vJAQW0_RYSE  # Weird Frontal Plane Hip Stretch
+# Cb6UPLjp3yA  # Powerful "6 Pack Muscle" Exercise
+# ZaTQ4hkIBr4  # [TRAIN] Spontaneous Power Clean Mess
+# qmEBoa89cjg  # Simple Aesthetic Shoulder Routine
+# clmalMTzyJI  # Fun Workout for Smarter Muscles
+# q0J8jhFoRF8  # Stronger Overhead Press Stretch
+# fbm7yhdgzUI  # Aggressive Oblique Exercise
+PjUm0vokEM8  # I Will Not Lose... EVER!
+# 254mkDSWsk4  # Massive Traps and Quads with THIS 1 Exercise
+# Stl01EG3zVc  # [TRAIN] 100 lb. Dumbbell Grind In The Rain.
+_0Oj8oW6OGc  # Muscle, Meditation & Implicit Memory
+# qwuYCbS-2YE  # Fix Bench Press, Shoulder, and Elbow Pain
+# QB6KxnempmI  # [OPEN GYM] Proper Pulling & Dragon Flags
+# XTbLsiwS4cA  # [TRAIN] Angry Pressing & 100 Rep Curls
+YMlG5YYTY1Q  # Weak Little Bastards
+lVzYGUFELk4  # [BE Strength] Strength of Reverence
+RwJ2WuAoKEM  # [BE Strength] Strength of Perserverance
+5nnVscE8Aus  # [BE Strength] Strength of Forgiveness
+MBWPyuBYcKM  # [BE Strength] Strength of Assertiveness
+# HAfEGsJqJjA  # Best Lower Body "Strength & Structure" Exercise
+# Kd6zGR1k-fs  # [OPEN GYM] 5 x 5 Deadlifts, Bro Rows & Crazy Relay Races
+3CLBqH8sfZo  # [BE Strength] Strength of Acceptance
+citOmfgLJf8  # My Barbell "Puts Me Down & Lifts Me Up"
+nQGRuPyZ9Uc  # [BE Strength] Strength of Courage
+# AyaCs6Z_t-4  # Build Lean Hybrid Muscle
+BrNLVng8r3k  # Find Pleasure In The PAIN Of Training (the real reason I train)
+# BqCygMXtty4  # [OPEN GYM] Tree Jumping & Kettlebell Jerks
+# m6RcQshYQqg  # Spring Break Workout (try this)
+# 3vY-stG_R18  # Neuromuscular Strength Conversation [Part 2]
+# -pTWjjoGIuM  # Neuromuscular Strength Conversation [Part 1]
+# ubDlma4TgJs  # [OPEN GYM] Extremely Brutal Workout (in the rain)
+# TDlv75b6VfM  # Strength Camp Challenge: Deadlift Medley
+# uSJGv4bmwsM  # Strength Camp Challenge: Med Ball Toss
+# tStwC06qdwM  # How to Do a Front Lever (ft. Chris of The Barstarzz)
+# 2n1Wv3btna0  # Strength Camp eCoach: Deadlift Variations
+# QB7ARIdDiMU  # Strength Camp Challenge: Keg-Prowler Medley
+# fnzIzPedhho  # [OPEN GYM] Car Axle & Grip Strength Contest
+# hy0zK7-PGLk  # Strength Camp Challenge: Farmer Walk
+# a9UlelBPvHY  # Strength Camp Challenge: Broad Jump
+# 19WFNMi4V7U  # Strength Camp Challenge 2014 Highlights
+SE3YnAb2nY8  # Building a Team You Can Trust
+# 2yD7frzkdCo  # Strength Camp eCoach: Trap Bar Deadlift
+dqUt0JqhCkU  # Strength is not a hobby, IT'S A LIFESTYLE (ft. The Barstarzz)
+OoXo2gGHP8w  # Power Of Focusing On One Thing
+# 9nTPGp6q1G8  # [OPEN GYM] Biggest "Open Gym" Ever!
+# tvENlz7qLEY  # How To Do A "Human Flag" (ft. Ed of The Barstarzz)
+# M7B0HknXWcQ  # Farewell "Yo Elliott" Contest (Win iPad Air)
+# waO7TnvOk2U  # AeroSling
+# UHqXYyBiwm4  # Micro Fast Update (Long Term Results)
+# YsfECY5hXOQ  # Strongman Keg Making Disaster
+# GMy4sl9bze4  # Neurosomatic / Bioenergetic Therapy Session
+# AOjdkzR_Trc  # Neurosomatic Assessment on Elliott
+# FIQA6_zt1zg  # [OPEN GYM] How to Bench 550 lbs RAW!
+j9RQn524l2A  # "Micro Fasting" Q&A [Part 2]
+5LRoAidqH_E  # "Micro Fasting" Q&A [Part 1]
+zVQ09fs6PJY  # Elliott Is Always Right (come at me bro)
+qriTO36LknI  # Drop an Anchor in the Gym
+# zemYiYgAicg  # Elliott's "Micro Fast" Diet [lost 11 lbs in 3 weeks]
+# U75XUn2sGQk  # Strength Camp eCoach: JM Press
+# XFmg0NdnoIQ  # Is "Yo Elliott" Dead?
+s5TRFKceXLE  # Elliott's Bro-Science Research
+# ykFWGSEtK8c  # [OPEN GYM] Strength Camp from your iPhone
+vTbJTgXDxTo  # Elliott's 5 Rituals for Success
+Onk8OKrcOYM  # Train with Nothing to Prove
+yC_VFJAdcPk  # Changing Your "Body Structure"?
+# 0c5OL0oKxwk  # Strength Camp eCoach: Stone Load
+mV4mtr_Y_9E  # Ass too High when Squatting
+# W8fVovHCn2E  # [OPEN GYM] Old School Supplements & Sex Guilt
+2qj0qQcF_lc  # Bigger Muscles are Stronger?
+PQOZRt1IUcA  # Squat with toes straight or toes out?
+Ziq6pW7nkyE  # Most People Train the Back WRONG
+# xryuUHpK2OA  # Strength Camp eCoach: Pull Up Variations
+# YbRqYxtIcGE  # Micro Nutrients and Caloric Restriction w/ KC Craichy Of Living Fuel
+# uLaJ0dsH2xI  # Strength Camp Challenge Update
+MDxcr7Uhjwc  # The Way to Inner Motivation
+# IuTZOz4FVZ4  # Stretching Your Boundaries (cool announcement)
+gPYzLvSCMJk  # Exercise Order Principle
+# 6cQihIvonlY  # [OPEN GYM] The Hidden Messages Inside Your Muscles
+8w_3620-9O4  # Bodybuilding Sucks? Do This Instead
+cXpqKknfijM  # Afraid of Big Guys at the Gym (pussy?)
+# oHXYddMNOwk  # Interview with Founder of Living Fuel KC Craichy
+# RsccqQGcZX8  # Strength Camp eCoach: Zercher Squat
+25nn9LfA6bI  # How To Catch A "Muscle Virus"
+ZAMomjciRXk  # How to Choose the Right Training Program for YOU
+# DxR2QLKZqXY  # [OPEN GYM] Coaching Corrective Squats & Embarrassing Ab Exercises
+# uY61_e5dSi4  # [OPEN GYM] Elliott Is Short And Has Muscle Viruses!
+eQo0UFqByGw  # Back Squats are Best for THIS
+0NfphCiAYRQ  # Thick Hamstrings + Skinny Quads
+6ubLBScFbV4  # The Only Reason to Run
+# fwNI8aYZg8Y  # When Bodybuilding Meets Strongman Remix ft. Kali Muscle & Elliott Hulse
+SbMHd94d2Dw  # It's Better to Train with Bad Form
+vtQRh__ZLxs  # How To Make & Use Bioenergetic Stool (pre workout stretching)
+FzvZd-Um6mQ  # Donald Duck Butt and Bad Ankles
+Ixw2-xrCTaQ  # How Are You Brainwashing Yourself?
+# g34I5M35jbI  # Smith Machine Muscle Massacre
+43XLV9FhtBU  # Give 100% Effort...Then QUIT
+# hTH8NwvEOac  # [OPEN GYM] Basketball Butchery at Strength Camp
+bINbO65U024  # Strongest Version Of Your Children pt 2 (milk & movement)
+RPDLCliT9BI  # The Strongest Version of Your Children
+AGujDMhOGwQ  # Truth About Building Muscle For Older Guys
+jxjmpzUiGZc  # Lift That Shit, or Die Trying.
+# ctQ67d5hkDM  # Six-Pack Ab Insanity!
+-eeIiQ67_1U  # Can Chin Ups Ruin Your Physique?
+8mwncthWpPw  # Planet Fitness No Squat Rack (they don't give a FUCK about you!)
+TpUauN2Vetc  # More Important than Muscle and Strength
+# ad3KreL5ViI  # [OPEN GYM] A kid I used to train showed up today :)
+mntwdVMcJAg  # This is more important than SETTING GOALS
+W57nQvbD4PE  # Working Out Makes My Dick Limp
+# NFifaSIQtJg  # Strength Camp eCoach: Scarecrows
+Ei5jCD2h_00  # The ONLY Reason We Workout
+j6sjLXkDr1M  # Tap Water vs  Bottled Water
+YF2R7PAqGQk  # How Cancer Made Me an "Alpha Male"
+4H1vINZnm14  # Say it with your chest!  (RE: Kevin Hart - "Man boobs & Bitch Booty" video)
+YOQv6R1svuA  # Man Boobs + Bitch Booty
+gombqxeySO8  # Strange Secret for Bigger Arms
+# NWiPn96VxpE  # Strength Camp Challenge: Deadlift Medley
+# UnD-v8kdZqI  # Strength Camp eCoach: Rolling Tricep Extension
+XwjqjsW3LfI  # The Root of All Muscle Problems
+AEnHzV9XpL0  # "The Law of 3's" for Dieting and Success
+# YMEHJhQoos4  # [OPEN GYM] I'm impressed with these great kids!
+Bq2lrJ1YKtc  # One Weakness Can Ruin Your Whole Body
+# hY4_OcT6PT4  # Greatest Moment of 2013 (Thank You)
+Y1Pgwc8qHs8  # Freedom to Grow Stronger
+3ztD8xR9v8c  # 1 Program Change = BIG Results
+# 3dDOWcEvKA8  # Strength Camp eCoach: Bulgarian Split Squat
+G_SItASl9LE  # 3 Tips for Bigger Bench Press
+ooezYxAf6f4  # Integrity of Body & Mind
+RIdyfw4CbI0  # Best Natural Preworkout Ever
+# gl8z_IOAs-4  # [OPEN GYM] Breaking the F*cking Rules
+WUB7td3-BRg  # Working Out Saved Me from Suicide
+t3gyCgHOaL4  # Weak muscles? (Or is it tightness?)
+FMIhHZ8HMmY  # When Training Becomes a Chore, Quit!
+wK2euEj0Y5I  # What's the point of all this training? (angry poem)
+10sRg-HKCKk  # Traps are too Big?
+tCr8Vm_hL-Y  # Self Sabotage Syndrome
+htuCUJmfsdw  # Fix Ugly Forward Head Posture
+iVPjBrxBzY0  # Pick Things Up & Put Them Down
+# P_7CLgaCq-s  # Group Coaching Deadlift at Strength Camp Clinic
+Iv_7HCKhgU0  # Anabolic-Catabolic Cycles of Life
+# LH-aF9Z03jE  # Deadlift Gauntlet at Strength Camp
+# Eby-LcXCgBI  # Coaching the Deadlift with Tight Hamstrings
+# tFnwEsqJABU  # Teaching the Deadlift on a First Timer
+ONSbD1zclCM  # "Handicapped" Workouts
+# txDMD1K6hYM  # Prowler-Keg Medley at Strength Camp Clinic
+# 7fpvmDjFkFE  # [Open Gym] Chip Your Teeth and Keep Training
+# 4TuvD-d8KTI  # Unilateral Stability at Strength Camp Clinic
+Tei9hXDBJXs  # Exercise for Huge Traps and Upper Back
+# N4CuGi0CpCU  # Log Press at Strength Camp Clinic
+UPFpo0OgsyA  # 20 Rep Squat Routine (everyone do this atleast once)
+# ntwau8n-8DQ  # Strength Camp Challenge: Push/Pull Challenge
+# H9Jyg0BX6IQ  # Back Squat at Strength Camp Clinic
+# g3HTp6IcQTc  # Overhead Press at Strength Camp Clinic
+CivZoAL7NdM  # The Fat Boy Delusion
+# tQ5l80OR0xs  # Tire Flips at Strength Camp Clinic
+# gPI4fkpSPgg  # Stone Loading at Strength Camp Clinic
+# GwKd330L5WQ  # Ballistic Med Ball Training at Strength Camp Clinic
+# BVV_sCtRUf0  # Coaching Bent Row & Front Squat at Strength Camp Clinic
+0ZrXRqO2kvo  # One Set to Failure
+V1muRbBIYnI  # Advice for Skinny Bastards
+# 8qz2mXoyQdk  # Strength Camp Challenge: Keg Prowler Medley
+1-qb79MSJrg  # How to Grow Your Bones
+VqNXETdbRas  # Advanced Muscle Building: Manual Resisted Bodyweight
+# 5PKv75i24c0  # "Xtreme Roller" Workout (product review)
+# 7Ibj3VWlI8w  # [Open Gym] "Fresh Meat" at Strength Camp
+Gm0HfwE9ivg  # Brutal Shoulder Stretch?
+HVN6jdRaUnI  # You Don't Deserve to be Strong
+# uqZEUEQqC6k  # Strength Camp Challenge: Farmer Carry
+# QihtHz1PbfQ  # Strength Camp eCoach: Push Up Variations
+lPEEkEfgMNw  # Advanced Strength Principle: Hydraulic Breathing (Valsalva Maneuver)
+J6h_UsFbvfs  # I'll Never Squat or Deadlift Again!
+# ak8Cl3oHuyw  # [OPEN GYM] Raising The Bar & Crossing That Line
+6mjBaLVlQWw  # Brutal Hip Stretch that Works like Magic
+WqhCsgYkLJE  # Out of Shape? Just Do THIS
+3E-vNm2uJHI  # "Shut your brain off" [Transcendent Training]
+# 3HQD7_fbHAE  # Strength Camp Challenge: Med Ball Toss
+N_kJRjPmaAQ  # Supplements for New Bodybuilders
+cOQ7a9bqJ5w  # Advanced Muscle Building Principles: Drop Set
+mCUn3jSEBLU  # How to Stop Being a Bitch
+# sFxjTQQ-GG8  # [OPEN GYM] Getting Ready For Strength Camp Challenge?
+qgrJRdHeMiY  # How to Deal with Old Injuries
+raUp0rias7E  # Bodybuilding IS Strength Training
+# 3qEVk_GreVE  # Strength Camp Challenge [$5,000 Prize]
+# pnbQLDUJHkw  # Strength Camp eCoach: Push Up
+Isp6aOddV9o  # When To Do Rounded Back Deadlifts
+WAN4roQWXKE  # How Much Do You Love Training? (Achievement vs "At-Onement")
+# CdTKVshBVIc  # Training Vlog #31: Bodybuilding with One Hand
+# r6LCXOSZ9pU  # Training Vlog #30 [OPEN GYM] Big Black Balls & Owning Your Shit
+pNGR_V7pONw  # Advanced Strength Principles: Hyper Irradiation
+# 5FtR0YnvssM  # Honest Supplement Review #2 [WARNING: Graphic Ending]
+7o4Zn_7rTcU  # Strength Training with Seizures
+YGSUQe6D7SI  # What is your body capable of?
+# glv5zQDWrog  # Strength Camp eCoach: Upright Row
+atrPaxVJDn4  # How Strength Saved My Life
+# FKX0QE_fCY8  # Training Vlog #29 [OPEN GYM] Young Punks vs. Strength Camp
+jZM0YgrzwH0  # Fight the Flu by Being a Pussy
+abjVmecV30w  # No Squat Rack = Not a Real Gym
+jJtpjj0sTlw  # When to Use Belts and Straps
+# h3ZeFvqjpNk  # Shit Elliott Says #1
+# 4XXbz_lVl3Q  # Strength Camp eCoach: Wood Chop
+fdmiIq6OD7U  # Advanced Muscle Building Technique #1: SUPERSETS
+# 2rx9ICAMmOg  # Training Vlog #28 - Jerk Is Getting Bigger
+# d6jyHht6KME  # Second Layer Of Strength (interview with Eric Hulse)
+vH-Wx5ykc_c  # 300 Push Ups a Day
+# 2xamlmK7xBg  # Training Vlog #27 Fighting For Mirror Space at LA Fitness
+# ik6VmLSHklA  # Training Vlog #26: Strength Camp Challenge (got what it takes?)
+jIq_CzIntrE  # 3 Reasons your Back is F*cked Up!
+1xaqCsH0_5M  # Why are Crossfitters So Jacked?
+69KJ7lHaXQo  # What you ARE speaks louder than what you say!
+# nAAyEY0O2s8  # Elliott Hulse's STRENGTH CAMP
+V4Vsbq_Bfu4  # Who is digesting your food for you?
+qixbA9chn1s  # Dedication vs Sacrifice (what are you willing to do?)
+# VjifkANJshc  # Strength Camp eCoach: Cable Row
+szK7S8KmsWM  # 5 Principles of Strength Training
+oVQb094nYq4  # Exercises to Improve your Deadlift
+Pp4VPtxCscI  # My Girlfriend Lifts like a Man
+# DO9soioiiUE  # Training Vlog #25 - Jerk Blocks, Barbell Curls & Lil' Elliott
+# fowjJw8OWJU  # Training Vlog #24 [OPEN GYM] 855 Pound Deadlift & Thoughts Of Suicide
+ON3Oiyia6hg  # Bad Ass vs Boo Boo Kisser
+0buO9IRnbRk  # Best Workout for Intermittent Fasting
+6BPsRiU97MQ  # Shit People Ask Elliott (part 4)
+DFGfpxjGfSA  # NO Alternative to Squats
+cC3BFdMeTx8  # 5 Principles of Muscle Building
+# 60_kTlSl3T0  # Training Vlog #23 - GIANT Man Sighted at Strength Camp!
+gUxJdnb4HHQ  # Elliott is a LIAR and Thief?
+8G3SOzdHHfo  # The Meatless Monster Muscle Plan
+xW8RJw-gCnQ  # Total Power Training
+# TVgwDmTXLho  # Training Vlog #22 [OPEN GYM EDITION] Barbells and Acoustic Guitar
+CD3yxG1UH3M  # Isometrics Build Stronger & Harder Muscles
+# 4ropRXTu18s  # Training Vlog #21 -Snatch PR & Push Jerk Mess
+uMkGybXgmu8  # Strength Secret for Crossfit Athletes
+# 5CcR5O5mydQ  # Training Vlog #20 - Pulled Groin While Split Jerking
+# mHBSj78g6Jc  # Hater's Education (when boys challenge men) TRAILER
+# d0ezpvM1fwY  # Training Vlog #19  - stretch and technique work
+# 8cXZ_3-IhKU  # Strength Camp eCoach: Advanced Rear Delt Raise
+RWDznh9SHgA  # Corrective Deadlifting
+Q8eAqNKTMJs  # Do It Anyway (Feel Like It or Not)
+# jDe7GFSMkJQ  # Training Vlog # 18 - Power Snatch & Heavy Jerks
+# xZdDlDKRvhI  # Training Vlog #17 [OPEN GYM EDITION] Cocaine Coffee & Prowler While Fasting
+AVd7WGL24zQ  # Weak Ass and Tight Thighs
+9ZGSdQgVbWs  # Bulky Muscles to Lean and Ripped!
+# h22U5ZYR9vI  # Training Vlog #16 - Visitors from Europe stopped by!
+# 3EJBsjJGuok  # Strength Camp eCoach: Split Jerk
+# Grn8HFnYygg  # Training Vlog #15 [OPEN GYM EDITION] - Big Balls & Bullshit Excuses
+C_uIYgfSMOE  # Guaranteed Strength Records (Mental Anchoring Technique)
+# IDITVtEnXJs  # Training Vlog #14 - Olympic Lifts + Heavy Bodybuilding
+J-6W2B7vS28  # Deep Squatting Stretches
+K1b7ejKOb5g  # Do This Workout For ONE YEAR
+# 0QFBRSm1-dE  # Training Vlog #13 Heavy Jerks
+zA7qhcfOn78  # The Strength of Black and White (ft. Alan Watts)
+# ubeygAERyW0  # Strength Camp eCoach: Tire Flip
+hXFzPvkH7OQ  # Exercises that Make You Taller
+# qySNqsBkPvA  # Training Vlog #12 - Bloody Shins, Split Pants & TV Show
+4n3uxarGY3I  # Why Deadlifts Are Painful For Some People
+XmAOSprypJo  # Morality of Steroid Use
+# 1VOpScRyn6o  # Training Vlog #11 - Going Deeper
+# 1WXxGK1rG80  # Honest Supplement Review
+# BIORj_hTTEY  # Training Vlog #10 - New Mobility + Keys To Mastery
+# qkSASNRb39U  # Aesthetic Stone Lifting (with Frank Yang and friends)
+# VDl2Yj7q_XA  # New Equipment At Strength Camp (this is what happens)
+# AHwJMCXiM60  # Strength Camp eCoach: Pull Up
+sMqnK9LzuzY  # The Correct Way to Foam Roll
+lhC4vtY2A0M  # How to Fix Your Front Squat
+_fgAMhTqxTs  # Back to School Workout (how school destroys gains)
+# vIpEFDZvZZs  # Training Vlog #9: Intuitive Stretching (part 1)
+SkVOlnoIJ_o  # How to Reach Your "Genetic Limit"
+# aFMZUC2FhnQ  # Training Vlog #8: The REAL Dark Side Of Strength
+52eTlKDBgBA  # The Transcendent Rep
+mH7iCGDKdq0  # Tired All The Time?
+# L1UN7XIN1_0  # Strength Camp eCoach: Overhead Squat
+1EwvnewxBu8  # Training is a DRUG
+8pD7jpcbR5Q  # Dude, Take A Cold Shower!
+LZtxaPNoN18  # Why We Lose Motivation
+# F62w9C5Rxsw  # Training Vlog #7 - Accelerate + Head Up BRO!
+lMexmUk48II  # Ab Exercise for Strong Deadlifts
+# Xk2OQZ-aPso  # Training Vlog #6 - THANK YOU for your help
+K8ABs3kQxuM  # Steroids Make Women Wet For Me
+edWeHdSQHFU  # Squats Make Athletes Slower?
+# rLbBk9i9CIQ  # Training Vlog #5 - Sloppy Snatch
+R3dzzfXThpU  # Buried with the Barbell
+kIWRXow-kqU  # Instantly Do More Chin Ups
+U3SJxhGRfi8  # Drinking, Partying, & Growing Stronger
+# Oa5BEaQ9T6Y  # Strength Camp eCoach: Dips
+# qpty3s2tXMg  # Training Vlog #4 - Peace of barbell
+W1plkF5xUxo  # "Strength Pause" Sets for Bigger Gains
+# T9h95hF-p_g  # Training Vlog #3 - Drugs, Energy Systems and The Collective Unconscious
+NZt03jCHk6E  # "The Pyramid Of Performance"
+# FVP4F3y-Vpc  # Training Vlog #2 - Show you my ass, literally.
+# fG3UbkwMcKc  # Training Vlog #1 Playing Elliott Hulse
+# WxMKPgvA0gQ  # Brain Slave NO MORE! [trailer]
+iMx6x3kEPSM  # Fail First
+au8SCw5biWo  # Working Out for Other People
+TWsNjWvpN0o  # One Food that Destroys Gains
+# TImmxdzX0gk  # Strength Camp eCoach: Standing Barbell Twist
+BBSFGgnquUo  # How to Expose Muscle Weakness and Imbalance
+8LBVSobeNOg  # Healthy Weight Gainer Shake
+6zkFIAGplf8  # Enjoy Cigarettes and Make Gains
+lCqeifDWMqg  # Cheat Meal vs Cheat Day
+b1VFYchEGaM  # Best Workout to get VERY SORE
+Zbn-gcNuf1U  # You're Not Responsible?
+KRj38aE2kSI  # 50 lbs. to Your Deadlift Instantly
+# GCs_OnZl1RE  # Strength Camp eCoach: Goodmorning
+eoJyz5AnkyM  # "Dirty Workouts" for Pro Wrestling
+wqI5G6MbZS4  # You Can't Force This
+6ITIggOitYs  # Isolation Exercises Help Deadlifts
+j_HSeFkr09A  # Big Vascular Muscles
+Vh5N-wsjxaY  # Best Exercise for Hamstring Development
+5-VjSwnRf-0  # Abs on Skinny Guys is like Big Tits on Fat Chicks?
+BZX03ngwvIU  # CROWN Yourself!
+5cug994MeU8  # The Only Way to TRANSFORM Yourself
+4eGoLDMRMVs  # The Only Equipment You Need to Grow Stronger
+# TXFhjK3pPJ8  # Strength Camp eCoach: Box Jump
+bYE3kVZo97Q  # The Leg Press Dominator
+24mN25IWSDQ  # No GAINS for the Physiologically Weak
+We9pxWchqw0  # How to Workout with NO SLEEP
+NNLXkbiAX5s  # Natural Anabolic Stimulator
+NSKhHGjV4XA  # How to Fix Plantar Fasciitis
+2gLEA88UaAA  # this is why we train
+lR8aEWieM3o  # How to Build Lower Pectorals
+ZcoqBY4-ooU  # "Welcome to Hell Week, Bitches"
+# vZsZzu0TaS8  # Strength Camp eCoach: Floor Press
+zHlTNuPYRfo  # Truth About Aesthetics and Performance
+H0_plD8tcS8  # Simple Formula to Gain Weight 20+ lbs
+cK5csyYo4ks  # How Successful People Train
+sLA-t8aE_6w  # Elliott's Drunk Injury
+rtyB66bM7-U  # Always Start with STRENGTH
+KmpLPrhmbII  # Take action FIRST, ask questions later!
+fYJa_dYkvhE  # Workout Time Management
+Odip5KkuyRg  # Time to Develop Hidden Weaknesses
+# Iw9G3mvNnLI  # Strength Camp eCoach: Box Squat
+WDPzflGoACc  # The "No Stretch" Flexibilty Routine
+T6D483GYqAk  # Simple Stretches for Tight Hips and Back Pain
+hG9lUobaf5M  # Proper Form vs Heavy Weights
+zYehAtlDo50  # How Long Should My Workout Be? (45 min rule BS)
+YtbyMXsNQ3o  # Henry Cavill Superman Workout
+-l9zo1tYSwQ  # "To lead people, walk behind them" - LAO TZU: Tribute To Coaches Poem by Elliott Hulse
+7SJbBze7Tfk  # Chubby Bastard Becomes Ripped Stud
+# FhXlhANYYKc  # Strength Camp eCoach: Hang Clean
+FvUHUrAzhV4  # Cheap Simple Recipe for Bulking
+jvQho3EsxzM  # Bench Press Does NOT Build a Bigger Chest
+# qlGtz2z2MrQ  # Strength Camp Camo Tank Tops (overstock sale)
+rZ19sdR5O9Q  # Why Junk Food Makes You Stronger
+I6gPI2hMySc  # Begin With These Foundation Exercises (how I design workouts)
+depUSkb-exI  # Should I Use HGH?
+# yeJ4dmKyFCk  # What It's Like To Train At STRENGTH CAMP (the total experience)
+K7l47rXqRo0  # Only Way to Break Plateaus
+3r4sdtSTcxc  # Only ONE Exercise Matters (habit)
+2doDu8n7qsg  # How to Build Huge Traps
+# YCg1YxMt3oY  # Strength Camp eCoach: Bent Over Row
+OkqVneg7ovs  # Hybrid Calisthenic Muscle
+H1eOVrJIQpQ  # How to Front Squat with Tight Wrists
+R_bEInW1tPE  # How to Breathe when Squatting
+AIvXCE3Qjyg  # Best Alternatives to Deadlifts
+elCSLWBrYhc  # Why You SHOULD Train When Sore
+# rv9v428_CcY  # When Bodybuilding Meets Strongman ft. Elliott Hulse & Kali Muscle
+X9Ay58i0Sog  # Chiropractic Quackery
+# ubx4vitxsPs  # Strength Camp eCoach: Overhead Press
+HqHYfpYEi2A  # 4 Types of Deadlifts You Should Do
+2e_sliIlBy4  # "Starting Strength" by Elliott Hulse
+tSbQsnTfXKE  # The "Stiff Arm" Core Exercise
+MA_JAzJ8U4Q  # Squats DO NOT Strengthen Your Core
+aPnTpfaBNxU  # Scientific Research is Bullshit
+FcVpMScBZWM  # Movement That Trains Your Brain
+KFfDnrPJ3WM  # "For Everything We Gain, We Lose Something Else"
+Ri2sQHHBkj4  # It's Okay to be a "Cocky Bastard"
+FJlm3QTESKE  # Best Exercise for Strong Shoulders
+FTaFWFCqBzg  # Daily "Charge & Ground" Stretching Routine
+o1jWvFIPC_8  # Alternative to Front Squats
+zKFrK5yrOy8  # When It's Better to Lose Muscle
+18MGo_MdVkk  # "It's All ONE Thing" (movement reigns supreme)
+lLa9vDh6r4k  # Training for One Month, Where are My Gains?
+0u5quFbUF1c  # Racist Workout Partners = More Gains
+# x9HavZLXZI8  # "Your Body Is Your Mind"  Elliott Hulse Interview on The Ben Greenfield Show
+UR5hchS1gSA  # Goal Setting + Preparation = GAINS
+5euHa8YMMgk  # Are You Overtraining? (Simple Test)
+AnnUiaEoUwQ  # Train Like an Athlete, Eat Like a Bodybuilder
+zBjRJinSoOg  # "Controlled Overtraining" Method
+HKuMzZVH_Y0  # Substitute for Squats
+QYKyvTHy1-I  # Steroid Muscles and Tendon Tearing
+7NfJbe6ShSE  # Don't Get Stronger... BECOME STRENGTH!
+ZQSjIWEhvV0  # How to Stop the "Butt Wink" When Squatting
+N73rnNqlprc  # How to "Grind Out" Bench Press Reps
+# tCGkxYGt794  # "Yo Elliott Miami" HIGHLIGHT REEL
+GZ1hhr9H_9M  # Guaranteed Shoulder Damage!
+zD0s62cBP64  # Strength Moves From the Inside-Out (proximal-distal)
+_nY8IzoIhjM  # Squatting with Bad Knees and Tight Legs
+iC8qwSQ_a-w  # Sexy Athletic Muscle Workouts
+H4tW28rMimM  # Penis Surgery Makes Men Weak?
+WPaCupNhjns  # Shit that People Ask Elliott Part 3
+gsRZG4a9yTs  # Huge Shoulders, Tiny Hips (was your mom seductive?)
+80Nccf2muQs  # Everyone is Better Than Me (whiny bitch)
+73IWW-vLCY4  # "Pregnant Belly Abs"
+gxmtuD1HylI  # Yes, Squats Will Make You Shorter
+Eh9UUKDqXWw  # REMIX Training for Incomparable Gains
+UQGd_o7BcwA  # How to Grow Huge Legs
+ZslvYy44xUs  # Weak Ass and Knocked Knees
+4OarfZqbQVM  # Integrated Core Rotation Exercises
+CZAPb95ioPk  # Rack Pulls for Back Gains
+W5qcN_w_m8c  # How to Rebuild Your Deadlift Properly
+_WCSOZvhkvs  # How to Grow Huge Lower Lats
+fyPrfN5t1NI  # Thin Neck and Wrists Like a Woman (help me)
+hMoorU6tkjM  # Breath Into Your Balls Pre Workout (The Bow & Shake)
+et4_8UDxfig  # Meaty Torso for Tossing Chicks
+8q9XzZn819A  # Weird "Muscle Touching" Addiction
+xzj3GmrkELY  # How to Cheat Your Way Strong
+X0ka7Bip8aY  # Breast Milk Protein Shakes?
+BKPDYE6Ulh8  # Body Consciousness (Most Important Strength)
+zRHHfXba2-4  # Bench Pressing with a Hollow Bird Chest
+# s1GyL6nXhNA  # The Birth Of Tribal Bodybuilding (Elliott Hulse + Omar Isuf)
+iJRSZfRmApo  # Bad Workout Advice from Your Dad
+xIIE7dTv9Zw  # You Already Have the Right Answers
+arLIoiSgVC4  # Women Will Ruin Your Gains
+qeBx4HEGMXs  # Stronger Bench Press Foundation
+3YyA96CfNhA  # Neck Exercise Mistake
+BUOQoMpYvXk  # "Ass To The Grass" (squat low or go home)
+9aAQaGQ1oyE  # Muscle Building Cardio?
+DYWulxelwbU  # Embrace The Evil Resistance
+fqaXGm8pCvQ  # Is Suffering Necessary?
+Fz0aTdYbC70  # Death and Rebirth of Muscle and Life
+eOrvzewbj38  # Weird Hand Imbalance Destroys Gains
+B_DfVOUFOEM  # This Monster Inside Me (real source of motivation)
+u6d6iqSmJtQ  # The Magical Front Squat
+JKYnXh9je7E  # Sumo vs Conventional Deadlift
+2YC72_3kwqc  # Structural and Functional Strength
+# f_Pm-Ft93V8  # Penitentiary Style Workouts (CT Fletcher)
+XOqASnycup0  # Kettlebells Don't Build Muscle?
+iQ29zeCGHzI  # STOP Giving Squats A Bad Name!
+UOeXjLkTQmg  # Train Your Brain First
+ircGR5ZNSPY  # ATTITUDE is more important than programming
+MDpopOcXRtQ  # Barefoot Deadlifting
+# ttmMwdKacYA  # Strength Camp and Barstarzz
+# qMpjI66AjIA  # Homeless Dumbbells
+KmW2EVeU2ZI  # Stretches for Better Sex and Posture
+rEVtq1jaQww  # The Importance of "Mouth Breathing"
+jx1DFgMIS_s  # Why Crying Makes Your Body Stronger
+s7q8XsAepQs  # Why Am I Stronger on Machines than Free Weights
+Gz-uPiAUdsg  # Pain Between Shoulder Blades (broken heart pain)
+sVylMFWSIYw  # Gaining Muscle Mass with Bodyweight Exercises
+7PMTrZDE-IQ  # Strength Addiction
+BJaDby6Ccqo  # Building Muscle After Surgery
+# YYbXibVcXeo  # 4 Layers of Strength, Breathing Into Your Balls, Gut Health, Why Front Squat, with Elliott Hulse
+# XB3K_UIbkpc  # Strength Camp Performance Clinic (June 14th 2013)
+mzLDMeZJ3PU  # Draw My Life - Elliott Hulse
+ZJ_Il0tPt8c  # Do this between sets for more energy and less muscular imbalances
+Au2WVI5vbnM  # 3 Important Exercises For Your "Off Days"
+7WS989Ei31k  # The Only Way to Use a Smith Machine
+SYThBz0IsAY  # STOP Using Heavy Dumbbells
+# 0MZCnslKPeA  # Crossfit Workout with OSHO (on courage)
+qRbmzHKGxZg  # How to Get Rid of "Backne" (zits on your back)
+llZPgOby0aQ  # Add THIS Extra Workout to Grow Stronger Faster
+7QduF69rFoI  # My girlfriend looks good, but she could look better!
+YyUqT59-lcE  # Are 6 Pack Abs Genetic?
+TzDlY9tyQHo  # Vegan Diet Ruined My Sex Drive
+# EEcZzO4bXgQ  # Advanced 5x5 (get a Strength Camp Wristband)
+OBA6KXaWRDI  # Exercises that Build Energy
+LAoNgOZ3Hf4  # I can't sleep because I'm thinking too much
+XTUIptFt5JA  # Can You Squat and Deadlift in the Same Workout?
+# J4WrsPRHYSo  # Advanced Dumbbell Circuit Training
+zLnyb1xaRRU  # Will Bodybuilding Make Me Weaker?
+lH_jpiS_T7Y  # Quit Everything and Train
+sQ2_TGXcaMM  # Why I Believe Bodyweight Training is BEST
+RnoaEjvPeBg  # Why Deep Squatting is Critically Important
+1MErFAI4vHg  # Resistance to Growing Stronger
+3C2MkzlKNIo  # Magnify Your Strengths to Become Your Best
+SF3oBep2yDY  # I'm a Gym Virgin, What Should I Do?
+NvBKC_8TTao  # How to Make Other Men Respect You
+# 9AF-rW0pghg  # Outdoor Kettlebell Workout (while camping with my kids)
+C1hd5XC9IlM  # Carbing Up Before Bed?
+oFSCSXWrJ-M  # Can I Get Rid of "Gyno"?
+FhJbXPvSDKE  # How To Breathe Into Your Balls Like A Boss
+8cNIRiEXWl0  # Best Order of Exercises
+# 8CUlUe6bndw  # Back Workout With Mooji
+NzJ4Al60Xlo  # Bad Genetics
+cy9tkav8x14  # Your Fears and Anxieties Make You Weak
+ysuMQ6QeWMs  # Sumo Deadlifts Great for Back Pain
+FL4NfiqK2yM  # Strongest Version of a 700 lb. Man?
+CZXTpOBql78  # Pilates for Bodybuilders?
+# tXN-8cG8750  # This is how I dance (science and poetry)
+2MgB0uNKyQs  # Lifestyle Change That Destroys Gains
+XIRGAWWF-00  # A Simple Way to Stabilize Your Shoulder Joint
+wrtz4k0E02c  # How to Gain Mass on a Paleo Diet
+4WK6RMJYSZc  # Bicep Shaping Bullshit
+_DOM_tMIXIo  # Why Prison Inmates Are So Muscular
+# ZpILEwXgoEU  # Strength & Function Workout (in a BS hotel gym)
+# Lz4JlpJkrk0  # Elliott on Joe Rogan's Podcast?
+iZJ6SVJCjXA  # Working Out Can Ruin Your Health
+JbQW3CxihwU  # Need to Lose 60 lbs of Muscle (wtf?)
+# hYsQUyTo89c  # Conversations with Elliott Hulse #5 (Dude Where's My Health Podcast)
+vDACnIc1Nh8  # Low Back & Hip Tightness Prevents Squats
+# Gb1_dUPBWZA  # Elliott's Hotel Gym Workout (in dominican republic)
+22Qp7sJJ7AE  # Lost 100 lbs, Now My Metabolism is F*cked Up
+BichUCZBDEc  # How to Make Soft Muscles HARDER
+waTvLzhfwfA  # How Long Will My Strength Last If...?
+ZfiYocvK9bo  # How Inflammation Ruins Gains
+M85ApgdFSlo  # Fat & Lazy With Only 5 Months to Transform
+J8V_EJBtbg4  # Expand Your Ribcage for a Bigger Chest
+fIkoqmXW__w  # The ONLY 4 Exercises You Need to Grow Stronger
+y5xyxA4pyf4  # Build Size & Power to Knock Someone Out
+AxLwrC2VA1g  # How to know if you're overtrained? [Yo Elliott LIVE San Diego 2013]
+ERjDEfO70P0  # Low Back Pain Fix (OLD video about posture and low back pain)
+5wBTogMlr_c  # Science of STRONG POSTURE (physiological and energetic)
+m8ghzmmF_FA  # Fix bad posture with deadlifts
+M5syjgv8ByU  # Should I Sprint After Heavy Squats?
+SULKQYYeHME  # Build Bigger, Thicker Ab Muscles
+# 6woifZsy3G8  # Conversations With Elliott Hulse #4 (artofbaseball.net)
+lKK27-fRS8U  # Idea for Growing Bigger Calves
+# YGTf62wSS3o  # Deadlifts and Squats as Primal Patterns (Elliott w/ Paul Chek PART 3)
+# LQOdNdorwAg  # Deadlifts vs Squats (Elliott w/ Paul Chek PART 2)
+# nljpWski3Fk  # Why Deadlifts Are MOST Important (Elliott w/ Paul Chek PART 1)
+tJDQeIZl6jk  # Upright Rows BAD For Shoulders? [Yo Elliott Live San Diego 2013]
+2wI-SFzsUvg  # Can't Isolate Chest Muscles, What Should I Do?
+8DSJXIPlqGs  # Athletes Should NEVER Do These Workouts
+l3FaKt3mNFA  # Kill this Habit to Grow Stronger
+WdNKA9NUtjA  # How to Gain Mass with a Heavy Labor Job
+Z93uFZCkJ3k  # How Weight Belts CAUSE Back Pain
+p97goCeW8RM  # Magical Muscle Building Oil?
+8nqcAURl3R8  # Best Barbells for Growing Stronger
+Lr4LIOq3grw  # Vegetarian Muscle Building Advice
+IO4zIZB6suA  # Pro-Hormone Workout Routine?
+# mcDcFHrYJiQ  # Strength Camp HARLEM SHAKE
+W-ebyN7ZF48  # Getting More Cut
+# -Xk5FsJPUEw  # Conversations With Elliott Hulse #3 (agogefit.com)
+ysxvhGNUmeI  # Swimming for Bodybuilding Gains?
+n0ruwI8QRZA  # Best Workout After LONG Layoff
+# C_J06QRrB_k  # Conversations With Elliott Hulse (PART 2)
+ovDsE7NPwkI  # The Education of a Personal Trainer
+pJs6bIaLU10  # How to Kick Someone's Ass
+# QQm80JfDzpI  # Conversations With Elliott Hulse (PART 1)
+# zbdrj5ZlpaU  # Warrior Strength Exercises
+fW-bQOyc9Lk  # The ONLY Perfect Workout Routine
+# 2RDTFx5oPwo  # Dynamic Meditation Workout
+fJ5QPbJEFc0  # Use NEGATIVES for Brand New Gains
+GB2tBYVKaGs  # The Peanut Butter and Jelly Diet
+PLt4X1dYlT4  # Secret to Daily Workouts
+xIPwXz28DfA  # Stretch BEFORE or AFTER Workout?
+# zBsmTrZ9NI0  # Get RIPPED For Spring Break (free e-book)
+# M3IfZDnUqCM  # Muscles Ups and ZBB
+83YKX0iMD9I  # Starting a Garage Gym Business
+mOD5LbkQpLA  # Repetitive Movements that Destroy Muscles
+3wNwvOrwv_k  # Meal Timing vs. Macros (IIFYM)
+Rdd7IVE-DH4  # How to "Turn Off" Bad Muscles
+VG_oLbZpVOU  # How Much Recovery Before Competition?
+CfAynMHRLj8  # Deadlifts With Ralph Waldo Emerson
+-jPxtylo_ys  # What To Do About STRETCH MARKS
+OgRcrUU4hEU  # Fasted Cardio & Fat Burning Pills
+Zp-U79tlScw  # How to Not Give a FUCK
+_4TJBqtn58k  # The Most Powerful Training Idea Ever
+# X226QSIltZM  # Brand NEW Sexy Pressing Exercise
+1sLdCBknLM8  # P90X & Whey Protein Gains?
+Zpo-Ou62WvI  # Anorexic Male Bodybuilder?
+h1wEZZ5OWac  # Ultimate Test of Toughness
+vUyZU5Fu6XI  # How to Build a Power Rack Home Gym
+7xbayWR_m_4  # How Video Games Ruin Gains (Part 2)
+bmxL-5Z6vxY  # Girlfriend Dumped Me & Ruined My Body
+# OX5ADvqcfGE  # Integrated Upper-Lower Body Workout
+WTbIsSui4kk  # THIS exercise injured my testicles (how to stretch you balls)
+FEj-TOvllVU  # One Arm MUCH Weaker (Thoracic Outlet Syndrome)
+zsDpnrZZgpQ  # Can't Sleep and It's Ruining My Gains
+SaYDU-SPrsw  # How to Find a GREAT Training Partner
+vOzea036xyw  # Bodybuilding for MMA
+0Kp7vImeiRY  # How Video Games Destroy Gains
+9RNh3GWf9u0  # Stronger Front Squat Tip
+sVep05-A6yE  # Yoga Exercise for Strength Gains
+zp4MTyM9n0E  # 2013 FITNESS GOALS
+jVW02o3d5IU  # Posture Strength is MOST Important
+3BVhKKLe1eA  # Extreme Fat Loss (14 Days)
+SAnRyR0e38g  # Olympic Weight Lifting for Bodybuilders?
+BJ2lihn1Ir8  # Muscular Depression
+cKelkKvm49Y  # Easiest Fat Loss Method
+YNQF7YGs1QE  # Beat Genetics - Maximize Potential
+7dRR1OknY-0  # No Calorie Surplus for Strength Gains?
+WFHmofPNFWI  # Rep Range Confusion... Look Leaner?
+6gZxxOW1hak  # eating like THIS will kill you!
+5HGP7m5P7wM  # When to Eliminate Dairy
+l474TcM6yUI  # Pilates for Massive Bodybuilding Gains
+FtJgRTX9nXs  # Neurotic Holding Patterns (tight belly problem)
+I09GyfBvciE  # How to Eliminate Cravings
+U34_O2GQRes  # Get Bigger with Only Calisthenics
+A97JrDdWXXg  # German Volume Training
+f4vcSzG2mW4  # Deadlifting Twice a Week for Gains
+cOyHk-dT_68  # Crossfit is the One and Only Son of God
+# KkW2gonapvo  # I am not Elliott Hulse
+hq5OPxs4uAQ  # Build a Nervous System Like a Ninja
+I1K8zdKudmU  # Big Lats Look Stupid
+24RphtDtmkM  # Fastest way to lose muscle
+CqcDMQV_suw  # Deadlifts the best SHOULDER exercise
+RUP5xiGTOVc  # You're Making Yourself Sick...STOP IT!
+7TBr8S8FZdE  # Light Weights are Better for Getting Stronger
+ZEiDpeDSL44  # Workouts that Fu*k Up your Shoulders
+QjU9TcuZ7O0  # Front Squat Critique [Yo Elliott Live NYC 2012]
+GMWmBMn2ZKw  # Trick to Look More Vascular
+jF5z4j3MtDk  # Why Elliott Uses Barbells Not Dumbbells
+XLjTLKXnMic  # Truth About "Core Exercises" [Yo Elliott Live NYC 2012]
+wTSb3Xiuy6Q  # Killer Headaches from Working Out
+wY2iEYDY3Jk  # I Hate Water (Drink Kool Aid)
+DDuz2-u7zCI  # How to Gain Mass & Jump Higher
+_NaUuDdZ9Jg  # Deadlift-Shrugs for Bigger Traps
+Oo1kY33AhHE  # 6 Pack Abs Can Ruin Your Life
+r_Xrl1-Pc9A  # Loose Hanging Skin after fat loss
+# yd8vJFaSNjU  # Big Back & Kettlebell Workout
+# fYUWACwjzao  # Psycho leg workout made me puke and pass out
+629oTkAC3yA  # Stronglifts 5x5 (why I like it)
+hQ31rv1XM0E  # How to burn stubborn chest and belly fat
+y6yYQaA6XOk  # Natural Bodybuilding Cycles
+uPS2_FMaG_g  # Deadlifts WILL snap your shit up... or?
+MB0FtTBEiYs  # The Only Way to Balance Your Muscles (Nervous System)
+MG3MQfIBEO8  # Truth About Losing Muscle While Cutting
+BGXolfG94TA  # The Ultimate Bodybuilding Lifestyle
+no8Aze0DXNI  # Bodybuilding vs Strength Training (for looking good)
+2GgovA2jiDY  # Increase Bench Press Strength (Tricep Workout)
+XDuteL50R68  # DEEP Squats Fix Bad Posture
+RbBPeUmXFaU  # Best Exercises for a THICKER Back
+iwANntEzRwM  # How to Build Muscle at Planet Fitness
+QureRzyLo_0  # Best Cardio Workout Alternatives
+rlBzMd8b52c  # Will Tuna Give Me Mercury Poisoning?
+DR0p09c1pyQ  # Weightlifting Tears Anus Muscle Open
+474uP1_LefY  # Will Marijuana Smoke Slow Muscle Gains?
+TnsWG6L0u68  # Is "Locking Out" Bad for My Joints?
+B2OxnvPyKTM  # Women Laugh at My Big _____.
+Hc54G-yhRNE  # Strength Gains Without Getting "Bulky"
+SA0lBx9lAmM  # Squats Fix Premature Ejaculation
+LMjXYXrvXGc  # Smith Machine Better Than Free Weights
+0n7bH8ced0Y  # Soy Protein Makes You Weak & Womanly
+Rs_GXPfrQ78  # Trick To Building Bigger Back Muscles
+0Gn3hLE28bw  # Is Training 6 Days Per Week Too Much?
+Ya3lHupYUqg  # Plan to Sprint 4.34 40 Yard Dash
+Ap__41BhwSk  # Protein Shakes Make You Fat & Constipated
+efriX02Qyh8  # How to Build Muscle on Junk Food
+xLBeGADBn4w  # Horrible Squat Form
+Rtyj-OhSp4I  # Can I Build Muscle Using Only Bands?
+re7F-kTIGI0  # Bigger Chest Increases Bench Press
+bEMgBvVflKY  # Can I Bodybuild & Do Marathons at the Same Time?
+ksjEx_oaDYo  # Bad habits that destroy muscle gains (How to break them)
+vkNgl7ySagQ  # Dick Shrinking Workout?
+sFMb15TIodo  # 2 Exercises For Giant TRAP Muscles
+S1_g5DeWhdA  # How Be Aggressive and Kick Ass Harder!
+Cbg1TJQa0xI  # Intermittent Fasting to Gain Muscle Mass?
+3d8wqHADTpA  # I'm Too Skinny & Embarassed to Go to Gym
+_wtVh_elv-Q  # Broke My Neck, Now I'm Weak and Depressed
+i34keQ6ZGe0  # Is it OK to Lose Strength while Cutting?
+LWeHeuLlOVI  # Build Muscle While Doing Lots of Cardio
+# lVHsahS_v64  # 1 Year Transformation - Look Like Elliott Hulse
+DfBVrIparrU  # How to Gain Mass In Your Biceps
+4nzUD0s5QsU  # Stronglifts 5x5 Fat Loss Method
+bCnE-zMOq8o  # Meal Replacement Shakes Elliott Uses
+PrtShRp4agY  # Dense Chest Muscles vs. Droopy Tits
+# QSw-WtdsIjo  # "Bull Riding" Workout for Maximum Gains
+fisQWGxvxtM  # Breast Implants Ruining My Gains
+# O0tBq9d83Zo  # World's Strongest Chinup
+HBNXKw7iVdw  # Masturbation Gives Me Energy to Workout
+# jJaZgNnCqLw  # "Heavy Duty" Chest Workout
+Mj7uDp6FhG4  # Mike Mentzer's Heavy Duty Training (hero or hoax?)
+OuUifR6bAbk  # Should I Bulk During The Winter?
+hACFaaDeVhA  # Gains have Slowed, Should I take a Weight Gainer?
+IhmGkqDQigo  # Will Jogging Make My Muscles Disappear?
+k_FFIFhG6to  # Motivation Is Bullshit (this is what you need)
+U5GR9OFS9eY  # When to Take a Break from Training
+rlYHeJwwJhY  # Lifting Heavy While Cutting
+4LUzGB2HoX4  # Free Weights vs. Machines for Muscle Gains
+92YvNXkr5U8  # Why does Elliott drop the weight when Deadlifting?
+CbNhQ2dZRaA  # Books Elliott Hulse Reads (update + new website)
+oXWSW_fEeqM  # Lost All My Gains from a "Stomach Bug" HELP!
+QGH8eXny4WU  # How Many Calories to Eat Per Meal
+fbqUy-pHPik  # How Can I Make My Hips & Butt Smaller?
+bVsjaXcA_GE  # Eat Ramen Noodles For Muscle Gains?
+xBtPpoo4lHY  # Hybrid Training for Strength AND Size
+# FuXPWVOUUFY  # Post Workout Cigar Smoke (extended version as per request)
+LdXOHM6lr-s  # Training in a fasted state
+# xwHPEsUzm-o  # Heavy Deadlifts & Shepherds Pie
+7JDnQDTZCbc  # Muscles Bigger on One Side... HELP!
+ox1fGo-pHR0  # I'm Obsessed with Muscle Gaining (what Jesus would do)
+H3YpZ-Jez-0  # What is the Best Body Part Split?
+bPNKeXwPFhc  # Truth About Muscle Building Plateau
+baV5fiWds2A  # Bird Chest and Big Butt - What Should I Do?
+xXQ77KURFww  # Should I Do Insanity and Bodybuilding?
+GGboVL2A72o  # Do Lean People Have Sexier Faces?
+eJjJ4YK_Ak0  # Why Don't I Feel Sore After Strength Training?
+8iVvQ1dwf6E  # Why Do I Still Have Man-Boobs?
+YYRjNbEkprY  # How to Bulk Without Getting Fat
+OfGmO8GF5lE  # How Much Muscle Is Too Much?
+eOzA6j8VBLc  # Is Whey Protein Necessary?
+# Ngc3F9S6k90  # Back, Traps and Biceps Workout w/ Elliott in pink shorts
+uNPvRRXlVck  # How to Power Clean for Bigger Traps
+# 0MBftAHe7H0  # Push Up Chest Workout with bands
+# txboqwlm74g  # Heavy Incline Bench Press Workout (5 x 2)
+HoK8PYrBcCA  # How to Build Bigger Obliques
+6lfUJ392o4I  # How to Achieve Harder Muscles
+G2xReaI9kvM  # How to Increase Your Muscle Intelligence
+r27wQ25MB94  # How to Add Strength to a Bodybuilding Routine
+0dIjAHvMgvA  # Truth About Paleo Diet
+# gO_gKyIwKrw  # Heavy chest and shoulder workout
+kJWTbjeEvVY  # Drink Raw Milk for Muscle Gains
+# ytuFFG5zdjw  # Ring Chin Ups and Seasons of Strength
+GZbpUB5DoaY  # Does FLEXING build muscle?
+3GBLv9UvOgE  # Will you die a failure or a winner?
+ZiNB2VI0794  # Should I do Crossfit workouts and Paleo Diet?
+o0eWbk-0qdg  # The ONLY Muscle Building and Fat Loss Advice You'll Ever Need!
+YmwSsH9DwYk  # CNS Fatigue and Overtraining
+# 70OWNCR9r1c  # Pull, Back & Biceps Workout
+3IFKdrslFqk  # Cure for Tight, Painful Feet
+CfzCvxdsvps  # Two Workouts Per Week to Get Bigger and Stronger Muscles
+5CZt0iTK7BE  # Cutting Fat Makes You Look Bigger
+x7SOSddKARI  # Truth About Pro Hormone Supplements
+gh7stG0mltk  # Creatine Causes Erectile Dysfunction?
+6NImYncuitI  # How to Gain Muscle without Lifting Weights
+Ckq8wwRiGO4  # Drop Sets vs. Super Sets To Build Muscles
+20WCLxXfMG8  # How To Fix Shin Splints
+HySJql4OrWk  # Pyramid Sets For Muscle Building
+OpvTpc_nauI  # How To Build Wider Shoulder Muscles
+2SoaKHl_LQw  # Quality of Life with Cerebral Palsy (when you're different)
+lozkwiyVefw  # Plan To Lose Belly Fat Forever
+sHOm89QUchk  # How To Use Steroids
+AVtC0XyPMZI  # Increase MMA Power & Strength
+yP6x-cpqjYA  # Front Squats For Bigger Quads (not a bigger butt)
+13XRGVudsA4  # Best Vertical Jump Workout (deadlift / jump complex)
+XmhwmPFDzDw  # Low Back Pain From Shoulder Pressing
+A0X9ubhP_lU  # Bench Press Strength & Bigger Chest Muscles
+pJB0-8yW3MA  # Leg Pain & Constipation
+IS-PaYBDAkw  # How To Fix Chronic Sweating Problems
+r81eSWFC-1Q  # Ab Muscle Activation
+biFfR2sZGvA  # Truth About Deep Breathing
+JfMVBaIcmxA  # Best Mass Building Exercise
+rSZpKiQc0m0  # Tight Hip Muscles (one leg shorter than the other)
+0qy65sFEH_U  # Knee Pain From Squats (Flat Feet)
+Cc9EpWT5jYY  # Vegetarian Bodybuilding
+yh_GV4C1STQ  # Muscle Imbalances & The Nervous System
+# 0HKkp6oRhV8  # Single Leg Lower Body Workout
+GBsQ2SM6db0  # Your Abdominal Muscles Are Affected By Your Digestive System
+AmJRu64FeQ4  # Should Your Knees Go Past Your Toes When Squatting?
+# n45p1O6-N0U  # Push Press Workout (Power + Strength)
+# -D-9TjLuYjY  # How To Power Clean (power clean tutorial)
+# CvuJdrYc-Vc  # Power Clean Workout (STRENGTH & POWER TRAINING)
+# 8NS6JgPCRpU  # Front Squat Form [Behind The Scenes: Elliott Hulse's STRENGTHOLOGY]
+# O5VUEiE1r1s  # Bend Over Rows Form [Behind The Scenes: Elliott Hulse's STRENGTHOLOGY]
+# IKkG7gbbyYE  # Correct Deadlift Form [Elliott Hulse behind the scenes]
+# pZDX5Y1CnpA  # How To Deadlift With Good Form (STRENGTHOLOGY behind the scenes)
+p_f3jJ7L76g  # How To Strengthen Your Eyes (eye exercises)
+# kgsxBnaSxGU  # Speed Acceleration Drill
+TG_OxbwpdBo  # Build Stronger Neck Muscles
+Cd83ZeghE78  # Stretches To Improve Posture
+bmfz9h12r5k  # Primal Pattern Exercise Programming (for triathletes)
+# rFS-FJSnJbI  # Elliott Hulse Front Squat Wood Chop Workout
+L93MbDjwVPg  # Can You "Brainwash" Your Fat Away?
+zD-3j2g9w9U  # Daily Bio-Energizer Warm Up Routine
+# nc5VxU4-6vs  # Elliott Hulse (random muscle building workout)
+LesajjmPsHM  # Best Core Exercises For MMA
+# dNP5SOnw6WU  # MMA Exercises For Grip Strength
+R7wCquPbBC4  # How Laziness Might Make You STRONGER
+51dPF62ihWc  # Dead Lift Exercise Tip (how to use more quads)
+j1-fXA4V7_M  # Best Exercise To Isolate The Biceps Muscle
+# GMXRfu47LpU  # Gridiron Domination - Football Training
+GAU0018y0QQ  # When To Use Isometric Exercises
+C-0Qe80fUaU  # Squat Exercise Stretches For Tight Hips & Ankles
+QKkEa-oKiDw  # Intermittent Fasting For Fat Loss & Ramadan
+AT82bFf3rKM  # How To Take A Sh*t In Public
+Zv8rqIiSltA  # Best Exercise For Building Massive Legs
+xLaSuDQh5kY  # How To Workout With Back Pain, Bulging Disk / Herniated Disk
+WbZ1ppmVZH4  # Workout Longer And Harder (discharge rotation)
+huOdNKJ39uM  # How To Cure Premature Ejaculation
+XTU4ranZyL4  # Training With Disabilities (bioenergetic exercises)
+# xWeD7_Ud1Hs  # NEW Elliott Said What?!?! YouTube Channel
+m4OL8ROXwE4  # Failure Precedes Every Real Success (Go Fail)
+0iY1WbUHtPg  # Books For Becoming The Stronger You (character analysis)
+nok6-84JDCg  # Drinking Alcohol And Working Out
+# WWXxdyhUtj8  # Circus Dumbbell Pressing (practice)
+# mEmXcKdOixI  # Axle And Levers (GROW STRONGER #2)
+xB2IGljcXw4  # Mental Toughness
+# nrTgnh1_5qQ  # Strength Training Workout (GROW STRONGER #1)
+# eQC3JkJf8UY  # How To Build A Gymnastics Physique (GUEST VIDEO)
+U9VashyF418  # Do Whatever You Want To Do!
+# P-FQ4DyrU4c  # How To Lift Atlas Stones Like A Strongman
+# DdXthF2-aV4  # Heavy Dead Lifts & Bodyweight Workout
+# yz73VdbpIPs  # Triceps Workout For Bigger Arms
+# R1EbJi01Bv0  # Speed & Explosive Training at Strength Camp
+# qixgDsIzrSQ  # Heavy Pressing And Bodyweight Workout
+EITKHRBnpA4  # Tips For Fixing Horrible Squat Exercise Technique
+V7ZubJ5hJpU  # Drop Sets For Building Muscle Mass
+# vwBnhNkG2KQ  # How To Pick Up A Car (car dead lifts)
+# Oyf59-dPeXg  # Dead Lift Workout - Elliott Hulse
+nzK3g0pT250  # Exercises For Building Confidence (bioenergetic release)
+x2FzYhRfvOg  # How To Lose Weight And Get Stronger Naturally (without steroids)
+# kYaxQGU9ZsY  # Strongman Atlas Stone Workout
+# nX7aAilpBno  # Bodyweight Cluster Training (get jacked at home)
+gsOKCRziRPs  # Best Bodybuilding Exercises For Athletes And Football
+IvNj42M9Pzw  # 2 Muscle Mass Gaining Tips For Skinny Asian Dudes!
+jKkxGVdYKQ8  # Yo Elliott - Strength Questions!
+ccTSq_jACWQ  # Truth About Shoulder Pain And Exercise
+# D4V856zoibQ  # 320 lbs Stone Workout Strongman Training
+# NoWqX6VnWRE  # Elliott Hulse 800 lb Yoke Walk
+# 4yERymXXbWY  # Chris Barnard 1st Place 2012 FLA Strongman Novice
+# t_XpxD-ZL24  # Elliott Hulse Strongman - FL Championship 2012 (1st place win)
+mtNyeCy1KV0  # The Four Layers Of Strength (blueprint for the stronger you!)
+FH0jDpQBZAg  # How To Fix Knee Pain (jumper's knee)
+81AAx2vgRxU  # Wear A Weight Belt When Lifting HEAVY!
+# S4ppfXBp5o0  # Strongman Training, Axle Clean and Jerk
+RvgHKQfFCso  # How To Build Muscle Size And Density
+6Itf4ktU2E4  # Tight Hips and Sexual Repression
+# PCrY33ezoiU  # Keg Loading Strongman Workout
+o6zxenWSzkw  # How To Balance Your Biceps And Other Muscles
+# yO--xRhCgk4  # Farmer's Bar Deadlifts: Strongman Training
+133C8G0DJE0  # How To Make Money, Do Good & Be Free!
+HJL8stq2pto  # How To Be A Super Strong Badass Over 50
+6yeHGJejJKE  # It's Better To Quit Your Job, Than To Quit Training!
+# KV6081TEab0  # Over Head Axle Press Workout
+vQdn-xc2s34  # Squat Exercise Form (with knee pain / problems)
+# OUSbNZJgFBQ  # Speed Training at Strength Camp
+# 18DMK9PGad8  # Elliott Hulse's New Strength Camp Gym
+WxDaaFVXFyU  # The Best Reps, Sets And Rest When Training?
+# vHUXY-LD8dY  # Hybrid Finishers (hardcore edition)
+# wdfN3dslgs0  # Axle Dead Lift 540 x 2 Elliott Hulse
+RYx6j7eAA5g  # How Getting Stronger Makes You Smarter
+HVO_YrVIC48  # How To Learn, Think and Memorize Faster
+4WXdZRYPhYE  # Stronger Core Muscles For Stronger Posture
+# 19_L7EE_-m8  # Elliott Hulse's Strength Camp
+# VQiHO5T_vOs  # Elliott Hulse Dead Lift (@ 196 lbs)
+aV4ZVzoR-DM  # Truth About Sports Specific Exercises & Workouts
+Q6GQOYCh0Sc  # How To Become A Strength Coach Or Trainer (Elliott's career path)
+# r6hEW1W7jYc  # Sprinting Workouts For Power & Conditioning
+C7e_86OvrfQ  # HIIT Workouts For Fat Loss (vs. Diet)
+# z5DMTOR6D-A  # Full Body Workout (for when you're restarting your training)
+# GhoUNAkKZy0  # Build Bigger Lats (with this weird exercise)
+# JfwsLiWVv-s  # Chest Workout For A Bigger, Stronger Chest
+1B2mhZjma7U  # Best Protein Shake For Building Lean, Strong Muscle Mass
+# KpeUFhScPVI  # Thick Dense Shoulder Workout
+qYS_NcAnHRk  # The Truth About Building Strength (PART 7)
+# 9zAgg_HSNS4  # Best Leg and Thigh Exercise Workout
+hHGvgX0vDlI  # Motivation To Workout (when you don't feel like it)
+XRWTP9Vv8Lw  # How To Increase Energy For Workouts
+# g84T8r1bPCs  # Best Weighted Abs Exercises (upper and lower abs)
+edf5BlgAaEA  # How To Achieve Your Goals FASTER
+RG8PaU4GD1Q  # How To Build Muscle And Get Stronger
+pWw-yE5X-kE  # How To Do More Push Ups
+A4VDpoTWt1M  # How To Lose Weight (when you eat junk food)
+DP9-Idg3-nw  # The Truth About Building Strength (PART 6)
+r2uA5lIPNiE  # Cheap Fat Loss Foods (diet on a budget)
+UD8qQQI3b7Q  # The Truth About Building Strength (PART 5)
+wf5ZDyfxQb4  # How To Heal SI Joint Pain When Squatting
+# wnPhc-dDT3E  # Clubbell Workout (these are awesome!)
+mFJohmfyUSg  # The Truth About Building Strength (PART 4)
+4XQMQWiUdEw  # The Truth About Building Strength (PART 3)
+KMu7LXYFBO8  # How To Inspire Others
+k6nTlWFEzbc  # The Truth About Building Strength (PART 2)
+lEfmL-MnyqU  # The Truth About Building Strength (elliott hulse's version)
+n0Z6VLsq6So  # Truth About Sugar & Junk Food Cravings
+n2dPdbsBggw  # Upper Body Strength Development For Women
+umc0-i7EKrk  # Truth About Squatting Heavy Weights
+# sUchW4o8Eeg  # Butt Exercises for Strength & Sexiness (not really)
+X2L0MW437fA  # Truth About Abdominal Training & Muscle Building
+VxunOQYJxJE  # How To Increase Sex Drive and Testosterone Naturally
+3Xs8BDcQW8Y  # How To Heal Pulled Hamstring Injury
+MAHwBDVA_4Y  # How To Barbell Squat Without Neck Pain
+Kz1BuqeAxkE  # How To Get A Stronger Grip and Hand Strength
+N5PS-bjDTqA  # Strength and Power Development for Throwing Sports
+c1lv1jrr46Y  # How To Heal Shin Splints
+75-awvwitdg  # Fix Knee Pain From Squatting
+ZDKqaOrf6Ck  # Crossfit Review (Elliott's thoughts on Crossfit training)
+nZj9BCuFY8g  # Thoughts On Education & The Fitness Industry
+NpFSR_MeWz8  # Inspiration For Difficult Times
+SKezow44dOc  # The Truth About Motivation
+LZMDgj7ohps  # How To Fix Your Posture (the truth)
+25VhVdu_6v0  # How To Recover From An Injury
+oKJM5O3iTrw  # How To Gain Weight For Strongman
+pdWERbUBOc4  # How To Squat Low
+qp_EIoCnUYM  # Should You Wear A Weight Belt For Weight Lifting?
+gIvT2DvTCUY  # How To Make REAL Friends (that help you get stronger)
+Y1IoKYSPiJ8  # How To Balance Your Muscles
+98jxGJa-mPE  # Best Shoes For Weightlifting and Working Out
+WtWbVXTdpZg  # How To Increase Your Bench Press (quick tip)
+hC1b0iT4R5I  # How Skinny Kids Get Stronger (then beat up bullies)
+wXYxBwmlg0M  # How To Get Ripped Muscles
+# c47-tbOxRjs  # Stronger Grip For Farmers Walk Strongman Event
+KkkpThUw1YM  # Are You Overtraining? (and how to avoid it)
+wG8k3NB_K20  # How To Recover From Muscle Soreness
+3O39BzpUbjo  # How To Break A Fat Loss Plateau (Strong Virtute = Strong Body)
+dEwzyHeAlos  # Why Front Squats Are Better For Athletes
+bQ1dUjngcyg  # Pre Workout Energy Drinks (and exercise order)
+Ni9TfOLNCyk  # How To Do More Chin Ups
+0sMdWxE-Wgc  # How To Quit Smoking (and other stupid sh*t)
+JFjdBNn6n2M  # What To Eat For Energy, Fat Loss and Awesomeness
+GYS5e4O37J0  # Achieving Goals In The Face Of Resistance
+# XTfKiUn5GWc  # Core Workouts For Wrestlers
+LEmj8FAomO0  # How To Deadlift Like A Power Lifter
+1npN-qENNOU  # How To Get Rid Of Man Boobs (high estrogen)
+# MKz_1kaIJoE  # Elliott Hulse's Muscle Up
+hzqYJH461ks  # How To Fix Scapula Winging & Shoulder Pain
+# bcpsuGC2vHA  # How To Dunk A Basketball (really)
+# DTMYvkcjBhg  # Elliott's Pathetic Attempts at Muscle Ups
+j0wv41Sld0E  # Protein Shake Supplement (and the butt runs)
+# we9Zwye7B1s  # Kettlebell Training (for kettlebell experts)
+LbNLlRPgWtM  # What The Heck Does Elliott Hulse Read?
+shTRIzri1gs  # Build Explosive Strength
+# Il9Nqvj39jg  # How To Deadlift: Proper Exercise Form Videos
+# m5axfjEkq30  # How To Dead Lift part 4 (the science of dead lifting)
+# VBoM0eEzO5I  # How To Dead Lift part 3 (the science of dead lifting)
+# aafbPDRcFQc  # How To Dead Lift part 2 (the science of dead lifting)
+# NdjuX-GRby8  # How To Deadlift (the science of dead lifting)
+HlaY_nJPUzE  # How To Get Bigger and Stronger
+4y8-hVuzcuw  # Muscle Building Meals and Recipes
+# jVTtdQq-koI  # Lean Hybrid Muscle Cable Core Exercises
+GbCpkYhd0BA  # Build Leaner, Stronger Muscle (biologically superior?)
+0_t6fm21rqQ  # How To Build Lean Muslce Mass (hybird muscle training)
+3gicPn3nAPQ  # Fat Burning & Muscle Diet Plan
+9Syiob837Oc  # How To Fix Flat Feet (and other weird nagging injuries)
+7usNiXbA11w  # Fix Hip Pain while squatting (stretches & exercises)
+Mp-XSruWP5I  # How In Increase Testosterone Naturally (and other anabolic hormones)
+# iCbf2wqE4Gw  # How To Get Flat Abs (weird exercise that works!)
+prmAATGuj4U  # Sneaky Fat Burning Supplement HACK
+# FDrjJ55MYnA  # Wrestling Strength Workout (with homemade equipment)
+0mZ-0354b94  # How To Get Leaner Muscles as an athlete
+8b19o0tfK6E  # Core Strength For Throwing Faster and Harder
+# xv9NXUbe_ck  # Muscle Mass Building Success!
+H2Dos1RmNkw  # Muscle Building Meal Plan For Athletes
+R-72x3_YI90  # Fat Burning Workout For Athletes
+uG-9YTD5m2k  # Muscle Building Workout Program (explained)
+# mZLkwwi2ckE  # Strongman Training with Kegs and alternatives
+# w2PzNJN5-zg  # Free Muscle Building Program e book For Skinny Guys (download here)
+A65Rvivs5g8  # How To Fix Shoulder Pain for athletes
+QH95-5GTziU  # How To Fix Scoliosis with strength training
+JIaUklgPVC4  # How To Break Strength Plateaus
+jvplq6msqmM  # How To Get Stronger Legs
+y2HYv_3ODrk  # Fix Barbell Squat Form For Taller Athletes
+QqAesRLN-gw  # How To Barbell Power Clean (what muscles are used?)
+# 2qadBcivOM0  # Yo! Elliott (new youtube video Q & A series)
+# 7qNlbEaMO1s  # Total Xplosive Training
+i3xNW8W9HT4  # Grow A Pair - motivation to be decisive
+2fExtd7Ic3I  # Motivation To Take Action Without Permission - It's YOUR life!
+swDGlCRc0Aw  # Motivational Video To Get Psyched Up!
+# wG_tKbOzLyA  # Football Strength Training In Season Workout Design
+# 8Zq_nM5H3bk  # Do NOT Crunch - Vince Gironda advice for abs exercise
+# XZ-DE1jtaRQ  # Squat Exercise Technique Cues (how to coach the squat)
+# uuYVcwOFL-I  # Elliott Hulse, first day strongman training since biceps surgery
+# 9BTQebgxi8A  # Correct Dead Lift Form for tall athletes
+# d9ln6VcTGKE  # A Secret About Anabolic Steroids (2010 Update)
+# DrDgrVAREjo  # Bend Over Rows baseball strength training
+# dXzoOa8XPY4  # Elliott Hulse's Torn Biceps Surgery & Recovery Journal part 5
+uUy6K6E8kpg  # How To Earn Money By Doing What You Love - part 4
+wviBnkym2Qc  # Pay Your Dues!
+26lheqYbm5U  # How To Earn Money By Doing What You Love - part 3
+DlMZgIyX0Rs  # You Are NOT Safe!  (and never will be)
+GbO5sjXZaog  # Overcome Failure by staring it in the face!
+L6umoFupljs  # Zen Workouts - how to overcome resistance and train harder than ever!
+uU5qC5bnAKw  # How To Earn Money By Doing What You Love - part 2
+c6GpUY9HxdM  # How To Earn Money By Doing What You Love - part 1
+oztVMcWeWM4  # How Strong Are You? - The REAL Test Of Strength
+ooyI7YBM0uI  # Motivation To Start Your Own Personal Rebellion!
+dZlbk4qD5Bo  # Motivation To Abolish "Mental Slavery"
+AsJpJfEVGfE  # Motivation To Become The Strongest You: Sometimes You Gotta Piss People Off!!
+GOFx0uAiH24  # Motivation To Overcome The Fear Of Taking Action
+# zZ3Fx1n4Sco  # TacFit Commando ATTACK Video
+# 88sXoZ18Moc  # Get Upper Body Mass & Strength with Power Building Routines
+# oizAS9gfIwo  # Myths & Lies About The Bench Press Exercise
+o7ndM5wNzNg  # 6 Hulse Strength & Wisdom Principles Explained
+# AAnj2_rqCig  # Do NOT Try This Workout (Brutal Bull Workouts)
+# bF-JzS-RxqE  # Elliott Hulse's Torn Biceps Surgery & Recovery Journal part 4
+# ofeVIbb-EoY  # Elliott Hulse's Torn Biceps Surgery & Recovery Journal part 3
+yDliOr07Hdg  # Elliott's "Life Map" - How to make a mind map.
+# ToLwtHLBYP4  # Elliott Hulse's Torn Biceps Surgery & Recovery Journal part 2
+# kVWY62fL7sQ  # Elliott Hulse's Torn Biceps Surgery & Recovery Journal part 1
+# d_--jpWnu3U  # 2 Strongman Workouts For Football
+# UhIn9XjOJEk  # Elliott Hulse Yoke / Keg Medley
+# LPd9zXw69PM  # Elliott Hulse Log Press 345 lbs x 3
+# Yk4UXBBnt5E  # 355 lb. Log Press Disaster!!
