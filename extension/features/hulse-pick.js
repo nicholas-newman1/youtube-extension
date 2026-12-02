@@ -10,22 +10,116 @@
   // or 10 minutes in for long videos.
   const WATCHED_FRACTION = 0.5;
   const WATCHED_MAX_SECONDS = 600;
-  const STORAGE_KEY = 'hulsePick';
 
   const videos = new Map(HULSE_VIDEOS.map(([id, title, duration, views, date]) => [id, { id, title, duration, views, date }]));
-  let state = emptyState();
 
-  function emptyState() {
-    return { current: null, watched: {}, skipped: {}, unavailable: {} };
+  // ---- State, synced across machines ---------------------------------------
+  //
+  // State lives in chrome.storage.sync. Each machine writes only its own keys
+  // and the state is the union of every machine's record, so two machines
+  // never overwrite each other's progress, even if one was offline.
+  //   hp.<device>.m          { current, currentAt, skipResetAt }
+  //   hp.<device>.w0, w1, …  watched: "<11-char video id><ms timestamp in base36>", comma-separated
+  //   hp.<device>.s0, …      skipped
+  //   hp.<device>.u0, …      unavailable
+  // The lists are split into chunks to stay under sync's 8 KB per-item limit.
+  const KEY_PREFIX = 'hp.';
+  const BUCKET_LETTERS = { watched: 'w', skipped: 's', unavailable: 'u' };
+  const BUCKET_BY_LETTER = { w: 'watched', s: 'skipped', u: 'unavailable' };
+  const CHUNK_ENTRIES = 300; // ~20 bytes each
+  const DEVICE_ID_KEY = 'hulseDeviceId'; // in storage.local: it must not sync
+
+  let deviceId = null;
+  let raw = {};               // every hp.* item in sync storage, kept current by onChanged
+  let mine = emptyRecord();   // this machine's record
+  let state = { current: null, watched: {}, skipped: {}, unavailable: {} }; // merged view
+
+  function emptyRecord() {
+    return { current: null, currentAt: 0, skipResetAt: 0, watched: {}, skipped: {}, unavailable: {} };
+  }
+
+  function parseRecords(items) {
+    const records = {};
+    for (const [key, value] of Object.entries(items)) {
+      const m = /^hp\.([^.]+)\.(m|[wsu]\d+)$/.exec(key);
+      if (!m) continue;
+      const rec = (records[m[1]] ??= emptyRecord());
+      if (m[2] === 'm') {
+        rec.current = value?.current ?? null;
+        rec.currentAt = value?.currentAt ?? 0;
+        rec.skipResetAt = value?.skipResetAt ?? 0;
+        continue;
+      }
+      const bucket = BUCKET_BY_LETTER[m[2][0]];
+      for (const entry of String(value).split(',')) {
+        if (entry.length > 11) rec[bucket][entry.slice(0, 11)] = parseInt(entry.slice(11), 36);
+      }
+    }
+    return records;
+  }
+
+  function serializeRecord(rec) {
+    const prefix = `${KEY_PREFIX}${deviceId}.`;
+    const items = { [`${prefix}m`]: { current: rec.current, currentAt: rec.currentAt, skipResetAt: rec.skipResetAt } };
+    for (const [bucket, letter] of Object.entries(BUCKET_LETTERS)) {
+      const entries = Object.entries(rec[bucket]).map(([id, t]) => id + t.toString(36));
+      for (let i = 0; i * CHUNK_ENTRIES < entries.length; i++) {
+        items[`${prefix}${letter}${i}`] = entries.slice(i * CHUNK_ENTRIES, (i + 1) * CHUNK_ENTRIES).join(',');
+      }
+    }
+    return items;
+  }
+
+  // Recompute `mine` and the merged `state` from `raw`.
+  function rebuild() {
+    const records = parseRecords(raw);
+    mine = records[deviceId] ?? emptyRecord();
+    const all = [...Object.values(records)];
+    if (!records[deviceId]) all.push(mine);
+
+    // "Bring the skipped ones back" on any machine clears skips made before it.
+    const skipResetAt = Math.max(0, ...all.map((r) => r.skipResetAt));
+    const merged = { current: null, watched: {}, skipped: {}, unavailable: {} };
+    for (const r of all) {
+      Object.assign(merged.watched, r.watched);
+      Object.assign(merged.unavailable, r.unavailable);
+      for (const [id, t] of Object.entries(r.skipped)) if (t > skipResetAt) merged.skipped[id] = t;
+    }
+    state = merged;
+
+    // The current pick is the most recently chosen one that is still open.
+    let newest = -1;
+    for (const r of all) {
+      if (r.current && videos.has(r.current) && !isDone(r.current) && r.currentAt > newest) {
+        merged.current = r.current;
+        newest = r.currentAt;
+      }
+    }
+  }
+
+  function saveMine() {
+    const prefix = `${KEY_PREFIX}${deviceId}.`;
+    const items = serializeRecord(mine);
+    const changed = Object.fromEntries(Object.entries(items).filter(([k, v]) => JSON.stringify(raw[k]) !== JSON.stringify(v)));
+    const stale = Object.keys(raw).filter((k) => k.startsWith(prefix) && !(k in items));
+    Object.assign(raw, changed);
+    stale.forEach((k) => delete raw[k]);
+    rebuild();
+    const writes = [];
+    if (Object.keys(changed).length) writes.push(chrome.storage.sync.set(changed));
+    if (stale.length) writes.push(chrome.storage.sync.remove(stale));
+    return Promise.all(writes).catch((err) => console.warn('[hulse-pick] could not save to sync storage:', err));
   }
 
   async function loadState() {
-    const stored = (await chrome.storage.local.get(STORAGE_KEY))[STORAGE_KEY];
-    state = { ...emptyState(), ...stored };
-  }
-
-  function saveState() {
-    return chrome.storage.local.set({ [STORAGE_KEY]: state });
+    deviceId = (await chrome.storage.local.get(DEVICE_ID_KEY))[DEVICE_ID_KEY];
+    if (!deviceId) {
+      deviceId = crypto.randomUUID().slice(0, 8);
+      await chrome.storage.local.set({ [DEVICE_ID_KEY]: deviceId });
+    }
+    const items = await chrome.storage.sync.get(null);
+    raw = Object.fromEntries(Object.entries(items).filter(([k]) => k.startsWith(KEY_PREFIX)));
+    rebuild();
   }
 
   // ---- Picking -------------------------------------------------------------
@@ -35,26 +129,27 @@
   }
 
   function currentVideo() {
-    if (state.current && videos.has(state.current) && !isDone(state.current)) {
-      return videos.get(state.current);
-    }
+    if (state.current) return videos.get(state.current);
     let pool = HULSE_VIDEOS.filter(([id]) => !isDone(id));
     if (!pool.length) {
       // Everything watched or skipped: bring the skipped ones back around.
       pool = HULSE_VIDEOS.filter(([id]) => state.skipped[id] && !state.watched[id] && !state.unavailable[id]);
-      if (pool.length) state.skipped = {};
+      if (!pool.length) return null;
+      mine.skipResetAt = Date.now();
+      mine.skipped = {};
     }
-    if (!pool.length) return null;
-    state.current = pool[Math.floor(Math.random() * pool.length)][0];
-    saveState();
+    mine.current = pool[Math.floor(Math.random() * pool.length)][0];
+    mine.currentAt = Date.now();
+    saveMine();
     return videos.get(state.current);
   }
 
   function markAndAdvance(bucket, id) {
-    state[bucket][id] = Date.now();
-    if (state.current === id) state.current = null;
-    saveState();
-    // storage.onChanged re-renders this tab and any other open YouTube tabs.
+    mine[bucket][id] = Date.now();
+    if (mine.current === id) mine.current = null;
+    saveMine();
+    schedule();
+    // storage.onChanged re-renders other open YouTube tabs, here and on other machines.
   }
 
   // ---- Formatting ----------------------------------------------------------
@@ -266,8 +361,16 @@
   // ---- Wiring --------------------------------------------------------------
 
   chrome.storage.onChanged.addListener((changes, area) => {
-    if (area !== 'local' || !changes[STORAGE_KEY]) return;
-    state = { ...emptyState(), ...changes[STORAGE_KEY].newValue };
+    if (area !== 'sync') return;
+    let touched = false;
+    for (const [key, { newValue }] of Object.entries(changes)) {
+      if (!key.startsWith(KEY_PREFIX)) continue;
+      touched = true;
+      if (newValue === undefined) delete raw[key];
+      else raw[key] = newValue;
+    }
+    if (!touched || !deviceId) return;
+    rebuild();
     schedule();
   });
 

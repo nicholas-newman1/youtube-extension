@@ -28,9 +28,27 @@ that file (commented-out lines are excluded) and rerun `tools/build_video_list.p
   skipped automatically.
 - Once every video is watched or skipped, the skipped ones come back.
 
-State is kept in `chrome.storage.local` under `hulsePick` (current pick plus
-watched, skipped and unavailable IDs). To start over, remove the extension
-and load it again; that clears its storage. Reloading it keeps the storage.
+### Sync across machines
+
+The current pick and the watched, skipped and unavailable lists are kept in
+`chrome.storage.sync`, so they follow you to any computer where you're signed in
+to Chrome with sync on (including Extensions) and have loaded this extension.
+Watching or skipping on one machine updates open YouTube tabs on the others
+within a few seconds.
+
+- The `key` in `manifest.json` pins the extension ID
+  (`nonldncfncgpnnnogfgaalomcbfibpma`). Sync storage belongs to that ID, so keep
+  the key as it is. Without it, each machine would get a different ID from the
+  folder path and they wouldn't share anything.
+- Each machine writes only its own record (`hp.<device>.*` keys; the device ID
+  is in `chrome.storage.local`) and the state is the union of all records. Two
+  machines can't overwrite each other, even if one was offline for a while.
+- When neither machine has an open pick and both choose one at the same time,
+  they settle on the newer one once sync catches up.
+
+To start over everywhere: on a YouTube tab, open DevTools, switch the Console's
+context dropdown from "top" to "Subscriptions Tweaks", and run
+`chrome.storage.sync.clear()`. Then refresh.
 
 The thresholds are `WATCHED_FRACTION` and `WATCHED_MAX_SECONDS` at the top of
 `extension/features/hulse-pick.js`.

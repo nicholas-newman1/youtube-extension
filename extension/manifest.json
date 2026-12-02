@@ -3,6 +3,7 @@
   "name": "Subscriptions Tweaks",
   "version": "0.1.0",
   "description": "Personal tweaks to the YouTube subscriptions page.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAjetVKu2TGJQ1o02Rkv5tx/kIGhhEsoyuKvPy2bL30EXUBCm3kaN63/6otiSAlgvBQq0AFF+zj14wUsA636fJqyRTV6kZHGmLXHTprrfu9EVX44N14YlkY3sIQ8AKtzImTHlnD8ljQCRLu9iaAIT2p3YZvhpYzjvVjvqi6ZLbQYXMhjZ2GIzT7RC+A+t0IlHldSfRV0Gn4PFdW2ITiGv0xTXi4XcuVxsok/fQm3IFOXENVUPvgtwa9dGnOeOUpF19NV7loUp7jRHE9uJAGtwFP246yvuprbqEAknIkMejQLl2GAW6RlnkgKeGnWDfuyflU0/JPc2G4/yRSeHwu5BnJwIDAQAB",
   "permissions": ["storage"],
   "content_scripts": [
     {
